@@ -1,0 +1,18 @@
+Category,Count,Total Size (GB),Avg Size (MB),Duplicates,High Risk,Avg Age (days),In Projects
+development,143,0.0,0.0,0,0,0,115
+documents,118,0.0,0.0,0,0,0,98
+quarantine,97,0.0,0.0,0,97,0,80
+configuration,95,0.0,0.0,0,0,0,72
+temp_test,94,0.0,0.0,0,0,0,82
+music,86,0.0,0.0,0,0,0,63
+videos,77,0.0,0.0,0,0,0,57
+images,69,0.0,0.0,0,0,0,59
+archives,46,0.0,0.0,0,0,0,34
+photos,36,0.0,0.0,0,0,0,32
+databases,35,0.0,0.0,0,0,0,30
+business_docs,28,0.0,0.0,0,0,0,23
+audio_spoken,19,0.0,0.0,0,0,0,14
+executables,19,0.0,0.0,0,0,0,17
+academic,17,0.0,0.0,0,0,0,14
+graphics,14,0.0,0.0,0,0,0,12
+personal_docs,7,0.0,0.0,0,0,0,7

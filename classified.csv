@@ -1,0 +1,1001 @@
+name,path,size,mime,depth,parent,locType,age,recent,batch,hasVer,isTest,words,sizeCat,mimeCat,isDup,dupCount,wasted,projectID,projectName,riskScore,riskLevel,factors
+file_39.msi,/home/user/Downloads/Installers/file_39.msi,0,application/x-msi,5,Installers,deep,,False,,True,False,2,tiny,application,False,1,0,21,Installers (8 types),60,high,"dangerous_extension,zero_byte_file"
+VID_31831.webm,/home/user/Videos/Movies/VID_31831.webm,0,video/webm,5,Movies,deep,,False,,True,False,2,tiny,video,False,1,0,61,Movies (4 types),10,safe,zero_byte_file
+export_766.apk,/home/user/Downloads/export_766.apk,0,application/vnd.android.package-archive,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+summary_2023_03.odt,/home/user/Documents/Spreadsheets/Subfolder_3/summary_2023_03.odt,0,application/vnd.oasis.opendocument.text,6,Subfolder_3,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+clip_1.avi,/home/user/Videos/Exports/clip_1.avi,0,video/x-msvideo,5,Exports,deep,,False,,True,False,2,tiny,video,False,1,0,59,Exports (4 types),10,safe,zero_byte_file
+data_333.bat,/home/user/Documents/Receipts/data_333.bat,0,application/x-bat,5,Receipts,deep,,False,,True,False,2,tiny,application,False,1,0,10,Receipts (11 types),60,high,"dangerous_extension,zero_byte_file"
+recording_5.flac,/home/user/Music/Classical/Subfolder_3/recording_5.flac,0,audio/flac,6,Subfolder_3,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+middleware.php,/home/user/Projects/middleware.php,0,application/x-php,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+report_2020_10.txt,/home/user/Documents/report_2020_10.txt,0,text/plain,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+temp_848.conf,/home/user/Documents/Invoices/temp_848.conf,0,text/plain,5,Invoices,deep,,False,,False,True,2,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+export_215.db,/home/user/Documents/export_215.db,0,application/x-sqlite3,4,Documents,shallow,,False,,True,False,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+demo_26.mkv,/home/user/Videos/Movies/Subfolder_3/demo_26.mkv,0,video/x-matroska,6,Subfolder_3,deep,,False,,True,True,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+demo_3.mov,/home/user/Videos/Recordings/demo_3.mov,0,video/quicktime,5,Recordings,deep,,False,,True,True,2,tiny,video,False,1,0,63,Recordings (3 types),10,safe,zero_byte_file
+podcast_80.m4a,/home/user/Music/Albums/podcast_80.m4a,0,audio/mp4,5,Albums,deep,,False,,False,False,2,tiny,audio,False,1,0,24,Albums (4 types),10,safe,zero_byte_file
+beat_47.flac,/home/user/Music/Playlists/Subfolder_1/beat_47.flac,0,audio/flac,6,Subfolder_1,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+helper.cpp,/home/user/Projects/helper.cpp,0,text/x-c++src,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+temp_872.xml,/home/user/Projects/Python/temp_872.xml,0,application/xml,5,Python,deep,,False,,False,True,2,tiny,code,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+export_1000.xls,/home/user/Documents/Contracts/export_1000.xls,0,application/vnd.ms-excel,5,Contracts,deep,,False,,True,False,2,tiny,document,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+data_993.ppt,/home/user/Documents/Contracts/Subfolder_1/Subfolder_3/data_993.ppt,0,application/vnd.ms-powerpoint,7,Subfolder_3,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+backup_150.pptx,/home/user/Documents/Invoices/backup_150.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Invoices,deep,,False,,True,True,2,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+podcast_78.wma,/home/user/Music/Rock/podcast_78.wma,0,audio/x-ms-wma,5,Rock,deep,,False,,False,False,2,tiny,audio,False,1,0,30,Rock (5 types),10,safe,zero_byte_file
+recording_39.avi,/home/user/Videos/Archive/recording_39.avi,0,video/x-msvideo,5,Archive,deep,,False,,True,False,2,tiny,video,False,1,0,58,Archive (3 types),10,safe,zero_byte_file
+document_778.7z,/home/user/Downloads/Temp/document_778.7z,0,application/x-7z-compressed,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+test.js,/home/user/Projects/WebDev/test.js,0,application/javascript,5,WebDev,deep,,False,,False,True,1,tiny,code,False,1,0,55,WebDev (11 types),60,high,"dangerous_extension,zero_byte_file"
+movie_23.mov,/home/user/Videos/Home Videos/movie_23.mov,0,video/quicktime,5,Home Videos,deep,,False,,True,False,2,tiny,video,False,1,0,60,Home Videos (4 types),10,safe,zero_byte_file
+file_708.cfg,/home/user/Documents/Presentations/file_708.cfg,0,text/plain,5,Presentations,deep,,False,,False,False,2,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+summary_2022_12.txt,/home/user/Documents/Research/summary_2022_12.txt,0,text/plain,5,Research,deep,,False,,True,False,3,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+data_851.sh,/home/user/Projects/Scripts/data_851.sh,0,application/x-sh,5,Scripts,deep,,False,,False,False,2,tiny,code,False,1,0,52,Scripts (8 types),60,high,"dangerous_extension,zero_byte_file"
+data_663.ppt,/home/user/Documents/Receipts/Subfolder_2/Subfolder_1/data_663.ppt,0,application/vnd.ms-powerpoint,7,Subfolder_1,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+backup_104.gz,/home/user/Downloads/Browser Downloads/backup_104.gz,0,application/gzip,5,Browser Downloads,deep,,False,,True,True,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),10,safe,zero_byte_file
+config.html,/home/user/Projects/Archive/Subfolder_1/Subfolder_5/config.html,0,text/html,7,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+document_266.xlsx,/home/user/Documents/Receipts/document_266.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,5,Receipts,deep,,False,,True,False,2,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+episode_85.wma,/home/user/Music/episode_85.wma,0,audio/x-ms-wma,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+file_366.7z,/home/user/Downloads/Installers/Subfolder_5/Subfolder_1/file_366.7z,0,application/x-7z-compressed,7,Subfolder_1,deep,,False,,True,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+podcast_37.mp3,/home/user/Music/Rock/Subfolder_5/Subfolder_5/podcast_37.mp3,0,audio/mpeg,7,Subfolder_5,deep,,False,,True,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+export_185.json,/home/user/Projects/Game Dev/Subfolder_5/export_185.json,0,application/json,6,Subfolder_5,deep,,False,,True,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+backup_33.log,/home/user/Documents/Presentations/backup_33.log,0,text/plain,5,Presentations,deep,,False,,True,True,2,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+file_760.sqlite,/home/user/Documents/Research/file_760.sqlite,0,application/x-sqlite3,5,Research,deep,,False,,False,False,2,tiny,database,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+track_01.wav,/home/user/Music/Albums/track_01.wav,0,audio/wav,5,Albums,deep,,False,,False,False,2,tiny,audio,False,1,0,24,Albums (4 types),10,safe,zero_byte_file
+podcast_31.wav,/home/user/Music/Podcasts/podcast_31.wav,0,audio/wav,5,Podcasts,deep,,False,,True,False,2,tiny,audio,False,1,0,28,Podcasts (3 types),10,safe,zero_byte_file
+client.js,/home/user/Projects/Data Science/client.js,0,application/javascript,5,Data Science,deep,,False,,False,False,1,tiny,code,False,1,0,47,Data Science (12 types),60,high,"dangerous_extension,zero_byte_file"
+export_562.conf,/home/user/Documents/Work/export_562.conf,0,text/plain,5,Work,deep,,False,,False,False,2,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+api.ts,/home/user/Projects/Archive/api.ts,0,application/octet-stream,5,Archive,deep,,False,,False,False,1,tiny,executable,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+VID_26867.avi,/home/user/Videos/Tutorials/Subfolder_1/VID_26867.avi,0,video/x-msvideo,6,Subfolder_1,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+video_48.mp4,/home/user/Videos/Home Videos/video_48.mp4,0,video/mp4,5,Home Videos,deep,,False,,False,False,2,tiny,video,False,1,0,60,Home Videos (4 types),10,safe,zero_byte_file
+analysis_2021_10.rtf,/home/user/Documents/Work/analysis_2021_10.rtf,0,application/rtf,5,Work,deep,,False,,True,False,3,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+file_727.tar,/home/user/Downloads/Browser Downloads/file_727.tar,0,application/x-tar,5,Browser Downloads,deep,,False,,False,False,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),10,safe,zero_byte_file
+analysis_2021_07.docx,/home/user/Documents/Presentations/analysis_2021_07.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Presentations,deep,,False,,True,False,3,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+recording_28.ogg,/home/user/Music/Pop/recording_28.ogg,0,audio/ogg,5,Pop,deep,,False,,True,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+video_48.mkv,/home/user/Videos/Movies/video_48.mkv,0,video/x-matroska,5,Movies,deep,,False,,False,False,2,tiny,video,False,1,0,61,Movies (4 types),10,safe,zero_byte_file
+tutorial_39.mkv,/home/user/Videos/Clips/Subfolder_4/tutorial_39.mkv,0,video/x-matroska,6,Subfolder_4,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+banner_29.svg,/home/user/Pictures/Archive/banner_29.svg,0,image/svg+xml,5,Archive,deep,,False,,True,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+pic_49.gif,/home/user/Pictures/Landscape/pic_49.gif,0,image/gif,5,Landscape,deep,,False,,False,False,2,tiny,image,False,1,0,39,Landscape (5 types),10,safe,zero_byte_file
+logo_84.bmp,/home/user/Pictures/logo_84.bmp,0,image/bmp,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+footage_45.mov,/home/user/Videos/Recordings/footage_45.mov,0,video/quicktime,5,Recordings,deep,,False,,False,False,2,tiny,video,False,1,0,63,Recordings (3 types),10,safe,zero_byte_file
+document_849.sh,/home/user/Projects/Game Dev/Subfolder_5/document_849.sh,0,application/x-sh,6,Subfolder_5,deep,,False,,False,False,2,tiny,code,False,1,0,,,100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+logo_51.ico,/home/user/Pictures/Raw/logo_51.ico,0,image/x-icon,5,Raw,deep,,False,,False,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+config.php,/home/user/Projects/Archive/Subfolder_1/config.php,0,application/x-php,6,Subfolder_1,deep,,False,,False,False,1,tiny,code,False,1,0,,,10,safe,zero_byte_file
+document_276.ppt,/home/user/Documents/Taxes/document_276.ppt,0,application/vnd.ms-powerpoint,5,Taxes,deep,,False,,True,False,2,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+video_24.mp4,/home/user/Videos/video_24.mp4,0,video/mp4,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+client.cpp,/home/user/Projects/Archive/client.cpp,0,text/x-c++src,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+file_707.db,/home/user/Documents/file_707.db,0,application/x-sqlite3,4,Documents,shallow,,False,,False,False,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+temp_377.gz,/home/user/Downloads/Temp/Subfolder_5/temp_377.gz,0,application/gzip,6,Subfolder_5,deep,,False,,True,True,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+backup_34.xml,/home/user/Projects/Scripts/backup_34.xml,0,application/xml,5,Scripts,deep,,False,,True,True,2,tiny,code,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+report_2021_03.rtf,/home/user/Documents/Contracts/report_2021_03.rtf,0,application/rtf,5,Contracts,deep,,False,,True,False,3,tiny,document,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+beat_84.m4a,/home/user/Music/beat_84.m4a,0,audio/mp4,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+app.py,/home/user/Projects/WebDev/app.py,0,text/x-python,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+banner_23.ico,/home/user/Pictures/Archive/banner_23.ico,0,image/x-icon,5,Archive,deep,,False,,True,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+invoice_2025_09.pdf,/home/user/Documents/invoice_2025_09.pdf,0,application/pdf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+backup_406.xml,/home/user/Projects/Data Science/backup_406.xml,0,application/xml,5,Data Science,deep,,False,,False,True,2,tiny,code,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+footage_23.mp4,/home/user/Videos/footage_23.mp4,0,video/mp4,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+utils.html,/home/user/Projects/Archive/utils.html,0,text/html,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+photo_54.gif,/home/user/Pictures/Camera Roll/Subfolder_2/Subfolder_1/photo_54.gif,0,image/gif,7,Subfolder_1,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+screenshot_63.webp,/home/user/Pictures/Portraits/screenshot_63.webp,0,image/webp,5,Portraits,deep,,False,,False,False,2,tiny,image,False,1,0,40,Portraits (4 types),10,safe,zero_byte_file
+data_174.rar,/home/user/Downloads/data_174.rar,0,application/x-rar-compressed,4,Downloads,shallow,,False,,True,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+export_646.xml,/home/user/Projects/Archive/export_646.xml,0,application/xml,5,Archive,deep,,False,,False,False,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+track_63.wma,/home/user/Music/track_63.wma,0,audio/x-ms-wma,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+file_541.apk,/home/user/Downloads/file_541.apk,0,application/vnd.android.package-archive,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+test.cpp,/home/user/Projects/Game Dev/test.cpp,0,text/x-c++src,5,Game Dev,deep,,False,,False,True,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+notes_2022_12.txt,/home/user/Documents/Archives/notes_2022_12.txt,0,text/plain,5,Archives,deep,,False,,True,False,3,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+test.html,/home/user/Projects/test.html,0,text/html,4,Projects,shallow,,False,,False,True,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+app.js,/home/user/Projects/WebDev/app.js,0,application/javascript,5,WebDev,deep,,False,,False,False,1,tiny,code,False,1,0,55,WebDev (11 types),60,high,"dangerous_extension,zero_byte_file"
+mix_19.mp3,/home/user/Music/Electronic/Subfolder_5/mix_19.mp3,0,audio/mpeg,6,Subfolder_5,deep,,False,,True,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+export_427.xml,/home/user/Projects/Tools/Subfolder_2/export_427.xml,0,application/xml,6,Subfolder_2,deep,,False,,False,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+DSC_2583.svg,/home/user/Pictures/Wallpapers/DSC_2583.svg,0,image/svg+xml,5,Wallpapers,deep,,False,,True,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+utils.php,/home/user/Projects/Archive/utils.php,0,application/x-php,5,Archive,deep,,False,,False,False,1,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+document_832.msi,/home/user/Downloads/Browser Downloads/Subfolder_1/document_832.msi,0,application/x-msi,6,Subfolder_1,deep,,False,,False,False,2,tiny,application,False,1,0,19,Subfolder_1 (3 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+document_747.xlsx,/home/user/Documents/Contracts/Subfolder_1/document_747.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,6,Subfolder_1,deep,,False,,False,False,2,tiny,document,False,1,0,4,Subfolder_1 (2 types),10,safe,zero_byte_file
+data_29.db,/home/user/Documents/Notes/data_29.db,0,application/x-sqlite3,5,Notes,deep,,False,,True,False,2,tiny,database,False,1,0,6,Notes (6 types),10,safe,zero_byte_file
+notes_2024_10.odt,/home/user/Documents/Spreadsheets/notes_2024_10.odt,0,application/vnd.oasis.opendocument.text,5,Spreadsheets,deep,,False,,True,False,3,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+whitepaper_2023_05.docx,/home/user/Documents/Contracts/Subfolder_2/Subfolder_3/whitepaper_2023_05.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,7,Subfolder_3,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+resume_2024_08.pdf,/home/user/Documents/Personal/Subfolder_4/resume_2024_08.pdf,0,application/pdf,6,Subfolder_4,deep,,False,,True,False,3,tiny,document,False,1,0,8,Subfolder_4 (3 types),10,safe,zero_byte_file
+IMG_3593.png,/home/user/Pictures/Events/Subfolder_2/IMG_3593.png,0,image/png,6,Subfolder_2,deep,,False,,True,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+file_88.xls,/home/user/Documents/file_88.xls,0,application/vnd.ms-excel,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+document_477.pptx,/home/user/Documents/Presentations/document_477.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Presentations,deep,,False,,False,False,2,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+document_107.xls,/home/user/Documents/Notes/document_107.xls,0,application/vnd.ms-excel,5,Notes,deep,,False,,True,False,2,tiny,document,False,1,0,6,Notes (6 types),10,safe,zero_byte_file
+export_591.gz,/home/user/Downloads/Installers/export_591.gz,0,application/gzip,5,Installers,deep,,False,,False,False,2,tiny,archive,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+data_693.tar,/home/user/Downloads/Temp/Subfolder_1/Subfolder_2/data_693.tar,0,application/x-tar,7,Subfolder_2,deep,,False,,False,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+backup_640.tar,/home/user/Downloads/Compressed/Subfolder_5/Subfolder_2/backup_640.tar,0,application/x-tar,7,Subfolder_2,deep,,False,,False,True,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+client.js,/home/user/Projects/client.js,0,application/javascript,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),60,high,"dangerous_extension,zero_byte_file"
+presentation_31.flv,/home/user/Videos/presentation_31.flv,0,video/x-flv,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+file_417.pptx,/home/user/Documents/Taxes/file_417.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Taxes,deep,,False,,False,False,2,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+song_98.wma,/home/user/Music/song_98.wma,0,audio/x-ms-wma,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+recording_24.flac,/home/user/Music/recording_24.flac,0,audio/flac,4,Music,shallow,,False,,True,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+report_2024_02.odt,/home/user/Documents/report_2024_02.odt,0,application/vnd.oasis.opendocument.text,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+analysis_2022_07.doc,/home/user/Documents/Work/analysis_2022_07.doc,0,application/msword,5,Work,deep,,False,,True,False,3,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+VID_26197.mkv,/home/user/Videos/Recordings/Subfolder_2/VID_26197.mkv,0,video/x-matroska,6,Subfolder_2,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+index.ts,/home/user/Projects/Tools/Subfolder_5/Subfolder_1/index.ts,0,application/octet-stream,7,Subfolder_1,deep,,False,,False,False,1,tiny,executable,False,1,0,,,10,safe,zero_byte_file
+export_351.db,/home/user/Documents/Work/Subfolder_3/Subfolder_4/export_351.db,0,application/x-sqlite3,7,Subfolder_4,deep,,False,,True,False,2,tiny,database,False,1,0,,,10,safe,zero_byte_file
+data_155.sqlite,/home/user/Documents/Personal/Subfolder_4/data_155.sqlite,0,application/x-sqlite3,6,Subfolder_4,deep,,False,,True,False,2,tiny,database,False,1,0,8,Subfolder_4 (3 types),10,safe,zero_byte_file
+export_744.msi,/home/user/Downloads/Compressed/Subfolder_5/export_744.msi,0,application/x-msi,6,Subfolder_5,deep,,False,,False,False,2,tiny,application,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+service.rs,/home/user/Projects/Mobile Apps/service.rs,0,text/x-rust,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+backup_566.rar,/home/user/Downloads/Compressed/backup_566.rar,0,application/x-rar-compressed,5,Compressed,deep,,False,,False,True,2,tiny,archive,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+pic_47.ico,/home/user/Pictures/Raw/pic_47.ico,0,image/x-icon,5,Raw,deep,,False,,False,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+contract_2023_07.doc,/home/user/Documents/Invoices/Subfolder_3/contract_2023_07.doc,0,application/msword,6,Subfolder_3,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+app.java,/home/user/Projects/Mobile Apps/app.java,0,text/x-java,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+backup_754.zip,/home/user/Downloads/Installers/Subfolder_3/backup_754.zip,0,application/zip,6,Subfolder_3,deep,,False,,False,True,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+thumbnail_68.jpg,/home/user/Pictures/Wallpapers/thumbnail_68.jpg,0,image/jpeg,5,Wallpapers,deep,,False,,False,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+data_746.tiff,/home/user/Pictures/Events/data_746.tiff,0,image/tiff,5,Events,deep,,False,,False,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+export_719.yaml,/home/user/Projects/Archive/export_719.yaml,0,application/x-yaml,5,Archive,deep,,False,,False,False,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+data_773.bat,/home/user/Documents/Personal/data_773.bat,0,application/x-bat,5,Personal,deep,,False,,False,False,2,tiny,application,False,1,0,7,Personal (8 types),60,high,"dangerous_extension,zero_byte_file"
+view.java,/home/user/Projects/view.java,0,text/x-java,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+client.py,/home/user/Projects/Tools/client.py,0,text/x-python,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+wallpaper_64.svg,/home/user/Pictures/wallpaper_64.svg,0,image/svg+xml,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+api.cpp,/home/user/Projects/api.cpp,0,text/x-c++src,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+file_47.sql,/home/user/Projects/Game Dev/Subfolder_3/file_47.sql,0,application/sql,6,Subfolder_3,deep,,False,,False,False,2,tiny,database,False,1,0,,,10,safe,zero_byte_file
+video_42.flv,/home/user/Videos/Tutorials/video_42.flv,0,video/x-flv,5,Tutorials,deep,,False,,False,False,2,tiny,video,False,1,0,64,Tutorials (4 types),10,safe,zero_byte_file
+banner_81.jpeg,/home/user/Pictures/Portraits/banner_81.jpeg,0,image/jpeg,5,Portraits,deep,,False,,False,False,2,tiny,image,False,1,0,40,Portraits (4 types),10,safe,zero_byte_file
+backup_620.tiff,/home/user/Pictures/Landscape/Subfolder_3/Subfolder_2/backup_620.tiff,0,image/tiff,7,Subfolder_2,deep,,False,,False,True,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+file_77.apk,/home/user/Downloads/file_77.apk,0,application/vnd.android.package-archive,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+service.c,/home/user/Projects/Data Science/service.c,0,text/x-csrc,5,Data Science,deep,,False,,False,False,1,tiny,document,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+demo_31.avi,/home/user/Videos/Recordings/demo_31.avi,0,video/x-msvideo,5,Recordings,deep,,False,,True,True,2,tiny,video,False,1,0,63,Recordings (3 types),10,safe,zero_byte_file
+main.js,/home/user/Projects/main.js,0,application/javascript,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),60,high,"dangerous_extension,zero_byte_file"
+file_861.ppt,/home/user/Documents/Personal/file_861.ppt,0,application/vnd.ms-powerpoint,5,Personal,deep,,False,,False,False,2,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+audio_22.ogg,/home/user/Music/Electronic/audio_22.ogg,0,audio/ogg,5,Electronic,deep,,False,,True,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+screenshot_19.svg,/home/user/Pictures/Events/Subfolder_3/Subfolder_5/screenshot_19.svg,0,image/svg+xml,7,Subfolder_5,deep,,False,,True,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+data_994.zip,/home/user/Downloads/Temp/data_994.zip,0,application/zip,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+clip_44.flv,/home/user/Videos/Home Videos/Subfolder_1/clip_44.flv,0,video/x-flv,6,Subfolder_1,deep,,False,,False,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+data_37.yml,/home/user/Projects/Data Science/data_37.yml,0,application/x-yaml,5,Data Science,deep,,False,,True,False,2,tiny,code,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+image_28.jpeg,/home/user/Pictures/Portraits/image_28.jpeg,0,image/jpeg,5,Portraits,deep,,False,,True,False,2,tiny,image,False,1,0,40,Portraits (4 types),10,safe,zero_byte_file
+thumbnail_48.gif,/home/user/Pictures/Camera Roll/Subfolder_5/thumbnail_48.gif,0,image/gif,6,Subfolder_5,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+memo_2024_11.txt,/home/user/Documents/Research/memo_2024_11.txt,0,text/plain,5,Research,deep,,False,,True,False,3,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+pic_87.ico,/home/user/Pictures/Edited/Subfolder_2/Subfolder_1/pic_87.ico,0,image/x-icon,7,Subfolder_1,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+data_893.cfg,/home/user/Documents/Personal/data_893.cfg,0,text/plain,5,Personal,deep,,False,,False,False,2,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+backup_510.sqlite,/home/user/Documents/Spreadsheets/backup_510.sqlite,0,application/x-sqlite3,5,Spreadsheets,deep,,False,,False,True,2,tiny,database,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+file_536.conf,/home/user/Documents/Presentations/file_536.conf,0,text/plain,5,Presentations,deep,,False,,False,False,2,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+data_158.msi,/home/user/Downloads/data_158.msi,0,application/x-msi,4,Downloads,shallow,,False,,True,False,2,tiny,application,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+temp_482.sql,/home/user/Projects/Archive/temp_482.sql,0,application/sql,5,Archive,deep,,False,,False,True,2,tiny,database,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+file_409.conf,/home/user/Documents/file_409.conf,0,text/plain,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+mix_23.mp3,/home/user/Music/Classical/mix_23.mp3,0,audio/mpeg,5,Classical,deep,,False,,True,False,2,tiny,audio,False,1,0,25,Classical (5 types),10,safe,zero_byte_file
+temp_424.conf,/home/user/Documents/Receipts/temp_424.conf,0,text/plain,5,Receipts,deep,,False,,False,True,2,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+file_742.yaml,/home/user/Projects/Python/file_742.yaml,0,application/x-yaml,5,Python,deep,,False,,False,False,2,tiny,code,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+file_767.zip,/home/user/Downloads/Temp/file_767.zip,0,application/zip,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+podcast_93.flac,/home/user/Music/Jazz/Subfolder_1/Subfolder_2/podcast_93.flac,0,audio/flac,7,Subfolder_2,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+index.js,/home/user/Projects/index.js,0,application/javascript,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),60,high,"dangerous_extension,zero_byte_file"
+document_513.ini,/home/user/Documents/Receipts/Subfolder_5/Subfolder_2/document_513.ini,0,text/plain,7,Subfolder_2,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+config.rb,/home/user/Projects/config.rb,0,text/x-ruby,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+icon_89.ico,/home/user/Pictures/icon_89.ico,0,image/x-icon,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+footage_22.mkv,/home/user/Videos/footage_22.mkv,0,video/x-matroska,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+service.c,/home/user/Projects/Archive/Subfolder_1/Subfolder_5/service.c,0,text/x-csrc,7,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+logo_99.jpeg,/home/user/Pictures/Raw/logo_99.jpeg,0,image/jpeg,5,Raw,deep,,False,,False,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+mix_40.wav,/home/user/Music/Electronic/mix_40.wav,0,audio/wav,5,Electronic,deep,,False,,False,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+banner_22.jpeg,/home/user/Pictures/Edited/banner_22.jpeg,0,image/jpeg,5,Edited,deep,,False,,True,False,2,tiny,image,False,1,0,36,Edited (6 types),10,safe,zero_byte_file
+index.html,/home/user/Projects/WebDev/Subfolder_5/index.html,0,text/html,6,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+video_50.mp4,/home/user/Videos/Tutorials/video_50.mp4,0,video/mp4,5,Tutorials,deep,,False,,False,False,2,tiny,video,False,1,0,64,Tutorials (4 types),10,safe,zero_byte_file
+backup_944.apk,/home/user/Downloads/Browser Downloads/backup_944.apk,0,application/vnd.android.package-archive,5,Browser Downloads,deep,,False,,False,True,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),60,high,"dangerous_extension,zero_byte_file"
+export_327.apk,/home/user/Downloads/Browser Downloads/Subfolder_4/Subfolder_4/export_327.apk,0,application/vnd.android.package-archive,7,Subfolder_4,deep,,False,,True,False,2,tiny,archive,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+export_602.rar,/home/user/Downloads/export_602.rar,0,application/x-rar-compressed,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+export_257.sh,/home/user/Projects/Python/export_257.sh,0,application/x-sh,5,Python,deep,,False,,True,False,2,tiny,code,False,1,0,50,Python (16 types),60,high,"dangerous_extension,zero_byte_file"
+thumbnail_51.bmp,/home/user/Pictures/Events/thumbnail_51.bmp,0,image/bmp,5,Events,deep,,False,,False,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+temp_237.dmg,/home/user/Downloads/Browser Downloads/temp_237.dmg,0,application/octet-stream,5,Browser Downloads,deep,,False,,True,True,2,tiny,executable,False,1,0,18,Browser Downloads (7 types),10,safe,zero_byte_file
+document_493.sqlite,/home/user/Documents/Templates/document_493.sqlite,0,application/x-sqlite3,5,Templates,deep,,False,,False,False,2,tiny,database,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+podcast_42.wav,/home/user/Music/podcast_42.wav,0,audio/wav,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+budget_2020_11.rtf,/home/user/Documents/Personal/budget_2020_11.rtf,0,application/rtf,5,Personal,deep,,False,,True,False,3,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+banner_37.jpeg,/home/user/Pictures/banner_37.jpeg,0,image/jpeg,4,Pictures,shallow,,False,,True,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+movie_43.mov,/home/user/Videos/movie_43.mov,0,video/quicktime,4,Videos,shallow,,False,,False,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+pic_85.bmp,/home/user/Pictures/Wallpapers/pic_85.bmp,0,image/bmp,5,Wallpapers,deep,,False,,False,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+episode_95.flac,/home/user/Music/episode_95.flac,0,audio/flac,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+file_702.apk,/home/user/Downloads/Temp/file_702.apk,0,application/vnd.android.package-archive,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+image_67.jpeg,/home/user/Pictures/Raw/image_67.jpeg,0,image/jpeg,5,Raw,deep,,False,,False,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+photo_66.webp,/home/user/Pictures/photo_66.webp,0,image/webp,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+report_2020_06.doc,/home/user/Documents/Research/Subfolder_3/report_2020_06.doc,0,application/msword,6,Subfolder_3,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+presentation_8.wmv,/home/user/Videos/presentation_8.wmv,0,video/x-ms-wmv,4,Videos,shallow,,False,,False,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+data_536.ini,/home/user/Documents/Notes/Subfolder_4/data_536.ini,0,text/plain,6,Subfolder_4,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+index.html,/home/user/Projects/Data Science/index.html,0,text/html,5,Data Science,deep,,False,,False,False,1,tiny,document,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+icon_58.webp,/home/user/Pictures/Camera Roll/icon_58.webp,0,image/webp,5,Camera Roll,deep,,False,,False,False,2,tiny,image,False,1,0,35,Camera Roll (5 types),10,safe,zero_byte_file
+backup_570.log,/home/user/Documents/backup_570.log,0,text/plain,4,Documents,shallow,,False,,False,True,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+view.php,/home/user/Projects/view.php,0,application/x-php,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+beat_30.wma,/home/user/Music/Playlists/beat_30.wma,0,audio/x-ms-wma,5,Playlists,deep,,False,,True,False,2,tiny,audio,False,1,0,27,Playlists (3 types),10,safe,zero_byte_file
+temp_981.zip,/home/user/Downloads/Temp/temp_981.zip,0,application/zip,5,Temp,deep,,False,,False,True,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+main.js,/home/user/Projects/Data Science/main.js,0,application/javascript,5,Data Science,deep,,False,,False,False,1,tiny,code,False,1,0,47,Data Science (12 types),60,high,"dangerous_extension,zero_byte_file"
+temp_710.exe,/home/user/Downloads/Browser Downloads/temp_710.exe,0,application/x-msdownload,5,Browser Downloads,deep,,False,,False,True,2,tiny,executable,False,1,0,18,Browser Downloads (7 types),60,high,"dangerous_extension,zero_byte_file"
+thumbnail_44.gif,/home/user/Pictures/Landscape/thumbnail_44.gif,0,image/gif,5,Landscape,deep,,False,,False,False,2,tiny,image,False,1,0,39,Landscape (5 types),10,safe,zero_byte_file
+DSC_9827.webp,/home/user/Pictures/Events/DSC_9827.webp,0,image/webp,5,Events,deep,,False,,False,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+VID_86434.mkv,/home/user/Videos/Exports/Subfolder_3/VID_86434.mkv,0,video/x-matroska,6,Subfolder_3,deep,,False,,False,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+notes_2023_06.doc,/home/user/Documents/Templates/Subfolder_3/Subfolder_4/notes_2023_06.doc,0,application/msword,7,Subfolder_4,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+agenda_2023_09.pdf,/home/user/Documents/Archives/agenda_2023_09.pdf,0,application/pdf,5,Archives,deep,,False,,True,False,3,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+test.js,/home/user/Projects/Python/test.js,0,application/javascript,5,Python,deep,,False,,False,True,1,tiny,code,False,1,0,50,Python (16 types),60,high,"dangerous_extension,zero_byte_file"
+mix_83.aac,/home/user/Music/Singles/mix_83.aac,0,audio/aac,5,Singles,deep,,False,,False,False,2,tiny,audio,False,1,0,32,Singles (6 types),10,safe,zero_byte_file
+wallpaper_87.png,/home/user/Pictures/Vacation/wallpaper_87.png,0,image/png,5,Vacation,deep,,False,,False,False,2,tiny,image,False,1,0,43,Vacation (5 types),10,safe,zero_byte_file
+footage_3.wmv,/home/user/Videos/Movies/footage_3.wmv,0,video/x-ms-wmv,5,Movies,deep,,False,,True,False,2,tiny,video,False,1,0,61,Movies (4 types),10,safe,zero_byte_file
+view.css,/home/user/Projects/Data Science/view.css,0,text/css,5,Data Science,deep,,False,,False,False,1,tiny,document,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+temp_495.rar,/home/user/Downloads/temp_495.rar,0,application/x-rar-compressed,4,Downloads,shallow,,False,,False,True,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+temp_967.dmg,/home/user/Downloads/temp_967.dmg,0,application/octet-stream,4,Downloads,shallow,,False,,False,True,2,tiny,executable,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+file_940.yaml,/home/user/Projects/Game Dev/Subfolder_3/Subfolder_5/file_940.yaml,0,application/x-yaml,7,Subfolder_5,deep,,False,,False,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+index.cpp,/home/user/Projects/Scripts/Subfolder_1/index.cpp,0,text/x-c++src,6,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,53,Subfolder_1 (3 types),10,safe,zero_byte_file
+document_263.msi,/home/user/Downloads/Installers/document_263.msi,0,application/x-msi,5,Installers,deep,,False,,True,False,2,tiny,application,False,1,0,21,Installers (8 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+guide_2023_12.txt,/home/user/Documents/guide_2023_12.txt,0,text/plain,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+app.c,/home/user/Projects/Game Dev/app.c,0,text/x-csrc,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+demo_39.webm,/home/user/Videos/Home Videos/demo_39.webm,0,video/webm,5,Home Videos,deep,,False,,True,True,2,tiny,video,False,1,0,60,Home Videos (4 types),10,safe,zero_byte_file
+export_454.7z,/home/user/Downloads/export_454.7z,0,application/x-7z-compressed,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+proposal_2024_02.docx,/home/user/Documents/Receipts/proposal_2024_02.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Receipts,deep,,False,,True,False,3,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+whitepaper_2024_06.doc,/home/user/Documents/Taxes/whitepaper_2024_06.doc,0,application/msword,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+utils.js,/home/user/Projects/Archive/utils.js,0,application/javascript,5,Archive,deep,,False,,False,False,1,tiny,code,False,1,0,46,Archive (16 types),60,high,"dangerous_extension,zero_byte_file"
+temp_364.xml,/home/user/Projects/temp_364.xml,0,application/xml,4,Projects,shallow,,False,,True,True,2,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+backup_359.tiff,/home/user/Pictures/backup_359.tiff,0,image/tiff,4,Pictures,shallow,,False,,True,True,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+backup_263.7z,/home/user/Downloads/backup_263.7z,0,application/x-7z-compressed,4,Downloads,shallow,,False,,True,True,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+export_206.yml,/home/user/Projects/Python/Subfolder_5/Subfolder_4/export_206.yml,0,application/x-yaml,7,Subfolder_4,deep,,False,,True,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+backup_229.exe,/home/user/Downloads/Compressed/backup_229.exe,0,application/x-msdownload,5,Compressed,deep,,False,,True,True,2,tiny,executable,False,1,0,20,Compressed (7 types),60,high,"dangerous_extension,zero_byte_file"
+service.rb,/home/user/Projects/service.rb,0,text/x-ruby,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+config.py,/home/user/Projects/Data Science/config.py,0,text/x-python,5,Data Science,deep,,False,,False,False,1,tiny,document,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+episode_52.aac,/home/user/Music/Pop/episode_52.aac,0,audio/aac,5,Pop,deep,,False,,False,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+main.java,/home/user/Projects/Tools/main.java,0,text/x-java,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+podcast_9.mp3,/home/user/Music/Singles/podcast_9.mp3,0,audio/mpeg,5,Singles,deep,,False,,False,False,2,tiny,audio,False,1,0,32,Singles (6 types),10,safe,zero_byte_file
+icon_34.bmp,/home/user/Pictures/Screenshots/icon_34.bmp,0,image/bmp,5,Screenshots,deep,,False,,True,False,2,tiny,image,False,1,0,42,Screenshots (5 types),10,safe,zero_byte_file
+view.go,/home/user/Projects/Tools/view.go,0,text/x-go,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+document_222.zip,/home/user/Downloads/Browser Downloads/document_222.zip,0,application/zip,5,Browser Downloads,deep,,False,,True,False,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),10,safe,zero_byte_file
+view.html,/home/user/Projects/Data Science/Subfolder_1/Subfolder_2/view.html,0,text/html,7,Subfolder_2,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+service.c,/home/user/Projects/Tools/service.c,0,text/x-csrc,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+episode_14.wma,/home/user/Music/Jazz/episode_14.wma,0,audio/x-ms-wma,5,Jazz,deep,,False,,True,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+IMG_9311.svg,/home/user/Pictures/Vacation/IMG_9311.svg,0,image/svg+xml,5,Vacation,deep,,False,,False,False,2,tiny,image,False,1,0,43,Vacation (5 types),10,safe,zero_byte_file
+analysis_2025_03.rtf,/home/user/Documents/analysis_2025_03.rtf,0,application/rtf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+image_34.gif,/home/user/Pictures/image_34.gif,0,image/gif,4,Pictures,shallow,,False,,True,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+document_572.ini,/home/user/Documents/Receipts/Subfolder_2/Subfolder_1/document_572.ini,0,text/plain,7,Subfolder_1,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+config.go,/home/user/Projects/WebDev/config.go,0,text/x-go,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+service.php,/home/user/Projects/Python/service.php,0,application/x-php,5,Python,deep,,False,,False,False,1,tiny,code,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+data_388.db,/home/user/Documents/Reports/Subfolder_1/Subfolder_3/data_388.db,0,application/x-sqlite3,7,Subfolder_3,deep,,False,,True,False,2,tiny,database,False,1,0,,,10,safe,zero_byte_file
+export_406.cfg,/home/user/Documents/export_406.cfg,0,text/plain,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+export_877.msi,/home/user/Downloads/Browser Downloads/Subfolder_2/Subfolder_4/export_877.msi,0,application/x-msi,7,Subfolder_4,deep,,False,,False,False,2,tiny,application,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+file_588.bat,/home/user/Documents/Archives/file_588.bat,0,application/x-bat,5,Archives,deep,,False,,False,False,2,tiny,application,False,1,0,2,Archives (10 types),60,high,"dangerous_extension,zero_byte_file"
+helper.java,/home/user/Projects/Scripts/helper.java,0,text/x-java,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+file_92.tiff,/home/user/Pictures/Camera Roll/file_92.tiff,0,image/tiff,5,Camera Roll,deep,,False,,False,False,2,tiny,image,False,1,0,35,Camera Roll (5 types),10,safe,zero_byte_file
+handler.java,/home/user/Projects/Tools/Subfolder_3/Subfolder_4/handler.java,0,text/x-java,7,Subfolder_4,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+helper.rb,/home/user/Projects/Archive/helper.rb,0,text/x-ruby,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+component.php,/home/user/Projects/component.php,0,application/x-php,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+thumbnail_91.ico,/home/user/Pictures/Screenshots/thumbnail_91.ico,0,image/x-icon,5,Screenshots,deep,,False,,False,False,2,tiny,image,False,1,0,42,Screenshots (5 types),10,safe,zero_byte_file
+temp_600.db,/home/user/Documents/Reports/Subfolder_2/temp_600.db,0,application/x-sqlite3,6,Subfolder_2,deep,,False,,False,True,2,tiny,database,False,1,0,,,10,safe,zero_byte_file
+controller.go,/home/user/Projects/Mobile Apps/controller.go,0,text/x-go,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+wallpaper_14.svg,/home/user/Pictures/wallpaper_14.svg,0,image/svg+xml,4,Pictures,shallow,,False,,True,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+document_531.exe,/home/user/Downloads/Temp/Subfolder_1/document_531.exe,0,application/x-msdownload,6,Subfolder_1,deep,,False,,False,False,2,tiny,executable,False,1,0,,,100,critical,"dangerous_extension,suspicious_location,zero_byte_file,disguised_executable,multiple_indicators"
+service.rb,/home/user/Projects/service.rb,0,text/x-ruby,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+memo_2023_03.rtf,/home/user/Documents/Templates/memo_2023_03.rtf,0,application/rtf,5,Templates,deep,,False,,True,False,3,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+recording_39.wma,/home/user/Music/recording_39.wma,0,audio/x-ms-wma,4,Music,shallow,,False,,True,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+recording_46.mp4,/home/user/Videos/recording_46.mp4,0,video/mp4,4,Videos,shallow,,False,,False,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+component.ts,/home/user/Projects/WebDev/component.ts,0,application/octet-stream,5,WebDev,deep,,False,,False,False,1,tiny,executable,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+view.js,/home/user/Projects/Archive/Subfolder_3/view.js,0,application/javascript,6,Subfolder_3,deep,,False,,False,False,1,tiny,code,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+presentation_22.wmv,/home/user/Videos/Archive/presentation_22.wmv,0,video/x-ms-wmv,5,Archive,deep,,False,,True,False,2,tiny,video,False,1,0,58,Archive (3 types),10,safe,zero_byte_file
+logo_23.ico,/home/user/Pictures/Landscape/logo_23.ico,0,image/x-icon,5,Landscape,deep,,False,,True,False,2,tiny,image,False,1,0,39,Landscape (5 types),10,safe,zero_byte_file
+temp_719.cfg,/home/user/Documents/temp_719.cfg,0,text/plain,4,Documents,shallow,,False,,False,True,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+clip_1.flv,/home/user/Videos/clip_1.flv,0,video/x-flv,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+export_550.rar,/home/user/Downloads/export_550.rar,0,application/x-rar-compressed,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+memo_2020_04.rtf,/home/user/Documents/memo_2020_04.rtf,0,application/rtf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+beat_47.m4a,/home/user/Music/Electronic/Subfolder_3/beat_47.m4a,0,audio/mp4,6,Subfolder_3,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+export_880.cfg,/home/user/Documents/Invoices/export_880.cfg,0,text/plain,5,Invoices,deep,,False,,False,False,2,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+file_638.pptx,/home/user/Documents/Contracts/file_638.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Contracts,deep,,False,,False,False,2,tiny,document,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+mix_34.aac,/home/user/Music/mix_34.aac,0,audio/aac,4,Music,shallow,,False,,True,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+image_38.gif,/home/user/Pictures/Archive/image_38.gif,0,image/gif,5,Archive,deep,,False,,True,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+video_38.flv,/home/user/Videos/Movies/video_38.flv,0,video/x-flv,5,Movies,deep,,False,,True,False,2,tiny,video,False,1,0,61,Movies (4 types),10,safe,zero_byte_file
+backup_135.msi,/home/user/Downloads/Temp/backup_135.msi,0,application/x-msi,5,Temp,deep,,False,,True,True,2,tiny,application,False,1,0,22,Temp (9 types),100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+notes_2020_10.docx,/home/user/Documents/notes_2020_10.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+temp_253.dmg,/home/user/Downloads/temp_253.dmg,0,application/octet-stream,4,Downloads,shallow,,False,,True,True,2,tiny,executable,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+letter_2022_05.txt,/home/user/Documents/Receipts/letter_2022_05.txt,0,text/plain,5,Receipts,deep,,False,,True,False,3,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+audio_99.mp3,/home/user/Music/Classical/audio_99.mp3,0,audio/mpeg,5,Classical,deep,,False,,False,False,2,tiny,audio,False,1,0,25,Classical (5 types),10,safe,zero_byte_file
+icon_52.ico,/home/user/Pictures/Edited/icon_52.ico,0,image/x-icon,5,Edited,deep,,False,,False,False,2,tiny,image,False,1,0,36,Edited (6 types),10,safe,zero_byte_file
+guide_2021_01.odt,/home/user/Documents/Invoices/guide_2021_01.odt,0,application/vnd.oasis.opendocument.text,5,Invoices,deep,,False,,True,False,3,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+temp_318.log,/home/user/Documents/Personal/Subfolder_4/temp_318.log,0,text/plain,6,Subfolder_4,deep,,False,,True,True,2,tiny,document,False,1,0,8,Subfolder_4 (3 types),10,safe,zero_byte_file
+logo_49.jpg,/home/user/Pictures/logo_49.jpg,0,image/jpeg,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+service.go,/home/user/Projects/Tools/Subfolder_5/service.go,0,text/x-go,6,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+song_90.aac,/home/user/Music/Albums/song_90.aac,0,audio/aac,5,Albums,deep,,False,,False,False,2,tiny,audio,False,1,0,24,Albums (4 types),10,safe,zero_byte_file
+letter_2025_04.docx,/home/user/Documents/Spreadsheets/letter_2025_04.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Spreadsheets,deep,,False,,True,False,3,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+export_500.gz,/home/user/Downloads/Browser Downloads/Subfolder_1/export_500.gz,0,application/gzip,6,Subfolder_1,deep,,False,,False,False,2,tiny,archive,False,1,0,19,Subfolder_1 (3 types),10,safe,zero_byte_file
+temp_420.cfg,/home/user/Documents/Spreadsheets/temp_420.cfg,0,text/plain,5,Spreadsheets,deep,,False,,False,True,2,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+file_559.tiff,/home/user/Pictures/Archive/file_559.tiff,0,image/tiff,5,Archive,deep,,False,,False,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+guide_2021_04.txt,/home/user/Documents/Invoices/Subfolder_2/Subfolder_5/guide_2021_04.txt,0,text/plain,7,Subfolder_5,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+recording_13.webm,/home/user/Videos/Home Videos/recording_13.webm,0,video/webm,5,Home Videos,deep,,False,,True,False,2,tiny,video,False,1,0,60,Home Videos (4 types),10,safe,zero_byte_file
+document_429.gz,/home/user/Downloads/Installers/document_429.gz,0,application/gzip,5,Installers,deep,,False,,False,False,2,tiny,archive,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+mix_66.aac,/home/user/Music/mix_66.aac,0,audio/aac,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+data_349.sh,/home/user/Projects/Python/data_349.sh,0,application/x-sh,5,Python,deep,,False,,True,False,2,tiny,code,False,1,0,50,Python (16 types),60,high,"dangerous_extension,zero_byte_file"
+data_635.sql,/home/user/Projects/WebDev/data_635.sql,0,application/sql,5,WebDev,deep,,False,,False,False,2,tiny,database,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+component.java,/home/user/Projects/WebDev/Subfolder_2/Subfolder_2/component.java,0,text/x-java,7,Subfolder_2,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+service.html,/home/user/Projects/Python/service.html,0,text/html,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+temp_362.apk,/home/user/Downloads/temp_362.apk,0,application/vnd.android.package-archive,4,Downloads,shallow,,False,,True,True,2,tiny,archive,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+analysis_2024_07.odt,/home/user/Documents/Work/analysis_2024_07.odt,0,application/vnd.oasis.opendocument.text,5,Work,deep,,False,,True,False,3,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+presentation_15.webm,/home/user/Videos/Recordings/Subfolder_5/Subfolder_1/presentation_15.webm,0,video/webm,7,Subfolder_1,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+temp_774.tiff,/home/user/Pictures/Archive/temp_774.tiff,0,image/tiff,5,Archive,deep,,False,,False,True,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+config.rs,/home/user/Projects/config.rs,0,text/x-rust,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+index.cpp,/home/user/Projects/WebDev/Subfolder_5/Subfolder_1/index.cpp,0,text/x-c++src,7,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+temp_691.exe,/home/user/Downloads/temp_691.exe,0,application/x-msdownload,4,Downloads,shallow,,False,,False,True,2,tiny,executable,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+invoice_2025_11.pdf,/home/user/Documents/Archives/Subfolder_4/invoice_2025_11.pdf,0,application/pdf,6,Subfolder_4,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+handler.php,/home/user/Projects/Scripts/handler.php,0,application/x-php,5,Scripts,deep,,False,,False,False,1,tiny,code,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+data_247.xls,/home/user/Documents/Research/data_247.xls,0,application/vnd.ms-excel,5,Research,deep,,False,,True,False,2,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+file_765.json,/home/user/Projects/Archive/file_765.json,0,application/json,5,Archive,deep,,False,,False,False,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+track_58.wma,/home/user/Music/Albums/Subfolder_1/track_58.wma,0,audio/x-ms-wma,6,Subfolder_1,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+utils.java,/home/user/Projects/WebDev/utils.java,0,text/x-java,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+photo_60.gif,/home/user/Pictures/Camera Roll/photo_60.gif,0,image/gif,5,Camera Roll,deep,,False,,False,False,2,tiny,image,False,1,0,35,Camera Roll (5 types),10,safe,zero_byte_file
+file_368.db,/home/user/Documents/Research/file_368.db,0,application/x-sqlite3,5,Research,deep,,False,,True,False,2,tiny,database,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+temp_724.zip,/home/user/Downloads/Installers/temp_724.zip,0,application/zip,5,Installers,deep,,False,,False,True,2,tiny,archive,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+file_385.sh,/home/user/Projects/WebDev/file_385.sh,0,application/x-sh,5,WebDev,deep,,False,,True,False,2,tiny,code,False,1,0,55,WebDev (11 types),60,high,"dangerous_extension,zero_byte_file"
+letter_2021_04.rtf,/home/user/Documents/letter_2021_04.rtf,0,application/rtf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+document_682.cfg,/home/user/Documents/Reports/Subfolder_2/document_682.cfg,0,text/plain,6,Subfolder_2,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+export_908.apk,/home/user/Downloads/Browser Downloads/export_908.apk,0,application/vnd.android.package-archive,5,Browser Downloads,deep,,False,,False,False,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),60,high,"dangerous_extension,zero_byte_file"
+model.rs,/home/user/Projects/WebDev/model.rs,0,text/x-rust,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+handler.go,/home/user/Projects/Mobile Apps/handler.go,0,text/x-go,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+beat_57.wma,/home/user/Music/Classical/beat_57.wma,0,audio/x-ms-wma,5,Classical,deep,,False,,False,False,2,tiny,audio,False,1,0,25,Classical (5 types),10,safe,zero_byte_file
+document_182.pptx,/home/user/Documents/Notes/Subfolder_5/Subfolder_2/document_182.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,7,Subfolder_2,deep,,False,,True,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+song_3.wav,/home/user/Music/Singles/song_3.wav,0,audio/wav,5,Singles,deep,,False,,True,False,2,tiny,audio,False,1,0,32,Singles (6 types),10,safe,zero_byte_file
+demo_28.mkv,/home/user/Videos/Tutorials/Subfolder_5/Subfolder_4/demo_28.mkv,0,video/x-matroska,7,Subfolder_4,deep,,False,,True,True,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+service.c,/home/user/Projects/Mobile Apps/Subfolder_1/service.c,0,text/x-csrc,6,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+proposal_2024_04.rtf,/home/user/Documents/Templates/proposal_2024_04.rtf,0,application/rtf,5,Templates,deep,,False,,True,False,3,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+IMG_1531.ico,/home/user/Pictures/Wallpapers/IMG_1531.ico,0,image/x-icon,5,Wallpapers,deep,,False,,True,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+file_50.yml,/home/user/Projects/Data Science/file_50.yml,0,application/x-yaml,5,Data Science,deep,,False,,False,False,2,tiny,code,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+temp_546.xml,/home/user/Projects/Python/temp_546.xml,0,application/xml,5,Python,deep,,False,,False,True,2,tiny,code,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+temp_317.msi,/home/user/Downloads/Compressed/temp_317.msi,0,application/x-msi,5,Compressed,deep,,False,,True,True,2,tiny,application,False,1,0,20,Compressed (7 types),60,high,"dangerous_extension,zero_byte_file"
+temp_450.conf,/home/user/Documents/Archives/Subfolder_3/temp_450.conf,0,text/plain,6,Subfolder_3,deep,,False,,False,True,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+demo_33.wmv,/home/user/Videos/demo_33.wmv,0,video/x-ms-wmv,4,Videos,shallow,,False,,True,True,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+notes_2021_09.txt,/home/user/Documents/Taxes/Subfolder_4/Subfolder_2/notes_2021_09.txt,0,text/plain,7,Subfolder_2,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+episode_51.m4a,/home/user/Music/episode_51.m4a,0,audio/mp4,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+export_663.dmg,/home/user/Downloads/Installers/export_663.dmg,0,application/octet-stream,5,Installers,deep,,False,,False,False,2,tiny,executable,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+image_15.webp,/home/user/Pictures/image_15.webp,0,image/webp,4,Pictures,shallow,,False,,True,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+helper.cpp,/home/user/Projects/helper.cpp,0,text/x-c++src,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+handler.php,/home/user/Projects/Game Dev/handler.php,0,application/x-php,5,Game Dev,deep,,False,,False,False,1,tiny,code,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+data_586.yaml,/home/user/Projects/Python/Subfolder_5/Subfolder_4/data_586.yaml,0,application/x-yaml,7,Subfolder_4,deep,,False,,False,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+export_397.conf,/home/user/Documents/Research/export_397.conf,0,text/plain,5,Research,deep,,False,,True,False,2,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+main.cpp,/home/user/Projects/Archive/main.cpp,0,text/x-c++src,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+index.php,/home/user/Projects/index.php,0,application/x-php,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+backup_41.xlsx,/home/user/Documents/backup_41.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,4,Documents,shallow,,False,,False,True,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+beat_84.aac,/home/user/Music/Pop/beat_84.aac,0,audio/aac,5,Pop,deep,,False,,False,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+track_40.mp3,/home/user/Music/Playlists/Subfolder_4/track_40.mp3,0,audio/mpeg,6,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+data_116.zip,/home/user/Downloads/Compressed/Subfolder_3/Subfolder_5/data_116.zip,0,application/zip,7,Subfolder_5,deep,,False,,True,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+export_770.tar,/home/user/Downloads/Temp/export_770.tar,0,application/x-tar,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+file_612.msi,/home/user/Downloads/Temp/file_612.msi,0,application/x-msi,5,Temp,deep,,False,,False,False,2,tiny,application,False,1,0,22,Temp (9 types),100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+export_309.bat,/home/user/Documents/export_309.bat,0,application/x-bat,4,Documents,shallow,,False,,True,False,2,tiny,application,False,1,0,1,Documents (17 types),60,high,"dangerous_extension,zero_byte_file"
+clip_20.mov,/home/user/Videos/Movies/Subfolder_2/Subfolder_4/clip_20.mov,0,video/quicktime,7,Subfolder_4,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+document_267.sqlite,/home/user/Documents/Invoices/document_267.sqlite,0,application/x-sqlite3,5,Invoices,deep,,False,,True,False,2,tiny,database,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+song_73.ogg,/home/user/Music/song_73.ogg,0,audio/ogg,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+episode_72.flac,/home/user/Music/Electronic/episode_72.flac,0,audio/flac,5,Electronic,deep,,False,,False,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+video_38.flv,/home/user/Videos/Movies/video_38.flv,0,video/x-flv,5,Movies,deep,,False,,True,False,2,tiny,video,False,1,0,61,Movies (4 types),10,safe,zero_byte_file
+file_839.cfg,/home/user/Documents/file_839.cfg,0,text/plain,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+export_471.pptx,/home/user/Documents/Presentations/export_471.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Presentations,deep,,False,,False,False,2,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+footage_41.wmv,/home/user/Videos/Movies/footage_41.wmv,0,video/x-ms-wmv,5,Movies,deep,,False,,False,False,2,tiny,video,False,1,0,61,Movies (4 types),10,safe,zero_byte_file
+agenda_2020_10.txt,/home/user/Documents/Personal/agenda_2020_10.txt,0,text/plain,5,Personal,deep,,False,,True,False,3,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+document_80.sh,/home/user/Projects/Mobile Apps/Subfolder_2/document_80.sh,0,application/x-sh,6,Subfolder_2,deep,,False,,False,False,2,tiny,code,False,1,0,,,100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+photo_92.jpg,/home/user/Pictures/Wallpapers/photo_92.jpg,0,image/jpeg,5,Wallpapers,deep,,False,,False,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+clip_25.mkv,/home/user/Videos/Recordings/Subfolder_5/Subfolder_1/clip_25.mkv,0,video/x-matroska,7,Subfolder_1,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+client.cpp,/home/user/Projects/WebDev/client.cpp,0,text/x-c++src,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+thumbnail_78.png,/home/user/Pictures/Edited/thumbnail_78.png,0,image/png,5,Edited,deep,,False,,False,False,2,tiny,image,False,1,0,36,Edited (6 types),10,safe,zero_byte_file
+data_51.7z,/home/user/Downloads/Compressed/data_51.7z,0,application/x-7z-compressed,5,Compressed,deep,,False,,False,False,2,tiny,archive,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+main.php,/home/user/Projects/Tools/main.php,0,application/x-php,5,Tools,deep,,False,,False,False,1,tiny,code,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+temp_482.conf,/home/user/Documents/Personal/temp_482.conf,0,text/plain,5,Personal,deep,,False,,False,True,2,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+main.c,/home/user/Projects/Game Dev/Subfolder_4/main.c,0,text/x-csrc,6,Subfolder_4,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+DSC_6711.svg,/home/user/Pictures/Wallpapers/DSC_6711.svg,0,image/svg+xml,5,Wallpapers,deep,,False,,False,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+photo_92.png,/home/user/Pictures/Raw/photo_92.png,0,image/png,5,Raw,deep,,False,,False,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+song_92.wma,/home/user/Music/Pop/Subfolder_5/Subfolder_2/song_92.wma,0,audio/x-ms-wma,7,Subfolder_2,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+beat_19.wma,/home/user/Music/Rock/beat_19.wma,0,audio/x-ms-wma,5,Rock,deep,,False,,True,False,2,tiny,audio,False,1,0,30,Rock (5 types),10,safe,zero_byte_file
+document_710.tar,/home/user/Downloads/document_710.tar,0,application/x-tar,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+clip_27.mov,/home/user/Videos/Archive/clip_27.mov,0,video/quicktime,5,Archive,deep,,False,,True,False,2,tiny,video,False,1,0,58,Archive (3 types),10,safe,zero_byte_file
+budget_2023_07.rtf,/home/user/Documents/Templates/Subfolder_5/budget_2023_07.rtf,0,application/rtf,6,Subfolder_5,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+notes_2024_10.odt,/home/user/Documents/notes_2024_10.odt,0,application/vnd.oasis.opendocument.text,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+temp_373.ppt,/home/user/Documents/Presentations/temp_373.ppt,0,application/vnd.ms-powerpoint,5,Presentations,deep,,False,,True,True,2,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+image_9.jpeg,/home/user/Pictures/Archive/image_9.jpeg,0,image/jpeg,5,Archive,deep,,False,,False,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+data_285.ini,/home/user/Documents/Taxes/Subfolder_3/Subfolder_2/data_285.ini,0,text/plain,7,Subfolder_2,deep,,False,,True,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+document_240.ppt,/home/user/Documents/Archives/document_240.ppt,0,application/vnd.ms-powerpoint,5,Archives,deep,,False,,True,False,2,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+notes_2025_07.rtf,/home/user/Documents/Archives/notes_2025_07.rtf,0,application/rtf,5,Archives,deep,,False,,True,False,3,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+document_612.ini,/home/user/Documents/Presentations/document_612.ini,0,text/plain,5,Presentations,deep,,False,,False,False,2,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+icon_7.jpeg,/home/user/Pictures/Camera Roll/icon_7.jpeg,0,image/jpeg,5,Camera Roll,deep,,False,,False,False,2,tiny,image,False,1,0,35,Camera Roll (5 types),10,safe,zero_byte_file
+document_314.ini,/home/user/Documents/Receipts/document_314.ini,0,text/plain,5,Receipts,deep,,False,,True,False,2,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+view.java,/home/user/Projects/Archive/view.java,0,text/x-java,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+icon_97.webp,/home/user/Pictures/Portraits/icon_97.webp,0,image/webp,5,Portraits,deep,,False,,False,False,2,tiny,image,False,1,0,40,Portraits (4 types),10,safe,zero_byte_file
+export_733.conf,/home/user/Documents/Research/export_733.conf,0,text/plain,5,Research,deep,,False,,False,False,2,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+demo_38.mp4,/home/user/Videos/demo_38.mp4,0,video/mp4,4,Videos,shallow,,False,,True,True,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+recording_42.flv,/home/user/Videos/Projects/recording_42.flv,0,video/x-flv,5,Projects,deep,,False,,False,False,2,tiny,video,False,1,0,62,Projects (2 types),10,safe,zero_byte_file
+VID_39983.flv,/home/user/Videos/Tutorials/VID_39983.flv,0,video/x-flv,5,Tutorials,deep,,False,,True,False,2,tiny,video,False,1,0,64,Tutorials (4 types),10,safe,zero_byte_file
+data_75.sqlite,/home/user/Documents/Archives/data_75.sqlite,0,application/x-sqlite3,5,Archives,deep,,False,,False,False,2,tiny,database,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+data_146.dmg,/home/user/Downloads/Compressed/Subfolder_1/Subfolder_1/data_146.dmg,0,application/octet-stream,7,Subfolder_1,deep,,False,,True,False,2,tiny,executable,False,1,0,,,10,safe,zero_byte_file
+data_831.json,/home/user/Projects/WebDev/Subfolder_2/Subfolder_3/data_831.json,0,application/json,7,Subfolder_3,deep,,False,,False,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+video_19.avi,/home/user/Videos/Projects/Subfolder_3/video_19.avi,0,video/x-msvideo,6,Subfolder_3,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+file_640.ppt,/home/user/Documents/file_640.ppt,0,application/vnd.ms-powerpoint,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+temp_549.dmg,/home/user/Downloads/Temp/temp_549.dmg,0,application/octet-stream,5,Temp,deep,,False,,False,True,2,tiny,executable,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+config.java,/home/user/Projects/Scripts/Subfolder_3/Subfolder_1/config.java,0,text/x-java,7,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+temp_785.ppt,/home/user/Documents/Work/temp_785.ppt,0,application/vnd.ms-powerpoint,5,Work,deep,,False,,False,True,2,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+episode_12.mp3,/home/user/Music/Podcasts/episode_12.mp3,0,audio/mpeg,5,Podcasts,deep,,False,,True,False,2,tiny,audio,False,1,0,28,Podcasts (3 types),10,safe,zero_byte_file
+utils.py,/home/user/Projects/Python/utils.py,0,text/x-python,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+component.c,/home/user/Projects/component.c,0,text/x-csrc,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+view.rb,/home/user/Projects/Archive/Subfolder_3/Subfolder_2/view.rb,0,text/x-ruby,7,Subfolder_2,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+backup_445.sh,/home/user/Projects/Mobile Apps/Subfolder_5/backup_445.sh,0,application/x-sh,6,Subfolder_5,deep,,False,,False,True,2,tiny,code,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+video_41.mkv,/home/user/Videos/Projects/video_41.mkv,0,video/x-matroska,5,Projects,deep,,False,,False,False,2,tiny,video,False,1,0,62,Projects (2 types),10,safe,zero_byte_file
+footage_29.mkv,/home/user/Videos/Projects/Subfolder_2/Subfolder_1/footage_29.mkv,0,video/x-matroska,7,Subfolder_1,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+agenda_2021_11.odt,/home/user/Documents/Invoices/Subfolder_4/Subfolder_2/agenda_2021_11.odt,0,application/vnd.oasis.opendocument.text,7,Subfolder_2,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+temp_249.log,/home/user/Documents/Work/temp_249.log,0,text/plain,5,Work,deep,,False,,True,True,2,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+temp_312.rar,/home/user/Downloads/Compressed/temp_312.rar,0,application/x-rar-compressed,5,Compressed,deep,,False,,True,True,2,tiny,archive,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+config.java,/home/user/Projects/Data Science/config.java,0,text/x-java,5,Data Science,deep,,False,,False,False,1,tiny,document,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+export_932.conf,/home/user/Documents/Reports/export_932.conf,0,text/plain,5,Reports,deep,,False,,False,False,2,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+app.c,/home/user/Projects/Python/Subfolder_5/app.c,0,text/x-csrc,6,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,51,Subfolder_5 (4 types),10,safe,zero_byte_file
+temp_271.xls,/home/user/Documents/temp_271.xls,0,application/vnd.ms-excel,4,Documents,shallow,,False,,True,True,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+document_533.sh,/home/user/Projects/document_533.sh,0,application/x-sh,4,Projects,shallow,,False,,False,False,2,tiny,code,False,1,0,45,Projects (17 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+file_128.exe,/home/user/Downloads/Temp/file_128.exe,0,application/x-msdownload,5,Temp,deep,,False,,True,False,2,tiny,executable,False,1,0,22,Temp (9 types),100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+file_241.pptx,/home/user/Documents/Invoices/file_241.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Invoices,deep,,False,,True,False,2,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+file_690.apk,/home/user/Downloads/Temp/file_690.apk,0,application/vnd.android.package-archive,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+document_818.xml,/home/user/Projects/Game Dev/document_818.xml,0,application/xml,5,Game Dev,deep,,False,,False,False,2,tiny,code,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+view.js,/home/user/Projects/Archive/view.js,0,application/javascript,5,Archive,deep,,False,,False,False,1,tiny,code,False,1,0,46,Archive (16 types),60,high,"dangerous_extension,zero_byte_file"
+memo_2025_10.odt,/home/user/Documents/Taxes/memo_2025_10.odt,0,application/vnd.oasis.opendocument.text,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+recording_3.m4a,/home/user/Music/Albums/Subfolder_4/Subfolder_5/recording_3.m4a,0,audio/mp4,7,Subfolder_5,deep,,False,,True,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+podcast_56.aac,/home/user/Music/Electronic/podcast_56.aac,0,audio/aac,5,Electronic,deep,,False,,False,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+backup_488.yaml,/home/user/Projects/WebDev/Subfolder_4/backup_488.yaml,0,application/x-yaml,6,Subfolder_4,deep,,False,,False,True,2,tiny,code,False,1,0,56,Subfolder_4 (3 types),10,safe,zero_byte_file
+temp_388.sh,/home/user/Projects/temp_388.sh,0,application/x-sh,4,Projects,shallow,,False,,True,True,2,tiny,code,False,1,0,45,Projects (17 types),60,high,"dangerous_extension,zero_byte_file"
+clip_49.avi,/home/user/Videos/Archive/Subfolder_1/Subfolder_2/clip_49.avi,0,video/x-msvideo,7,Subfolder_2,deep,,False,,False,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+backup_1.log,/home/user/Documents/Invoices/backup_1.log,0,text/plain,5,Invoices,deep,,False,,True,True,2,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+main.py,/home/user/Projects/Scripts/Subfolder_3/main.py,0,text/x-python,6,Subfolder_3,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+VID_28884.mov,/home/user/Videos/Tutorials/Subfolder_4/VID_28884.mov,0,video/quicktime,6,Subfolder_4,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+mix_9.m4a,/home/user/Music/Pop/mix_9.m4a,0,audio/mp4,5,Pop,deep,,False,,False,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+backup_382.sh,/home/user/Projects/Archive/backup_382.sh,0,application/x-sh,5,Archive,deep,,False,,True,True,2,tiny,code,False,1,0,46,Archive (16 types),60,high,"dangerous_extension,zero_byte_file"
+client.rs,/home/user/Projects/Scripts/Subfolder_1/client.rs,0,text/x-rust,6,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,53,Subfolder_1 (3 types),10,safe,zero_byte_file
+track_33.aac,/home/user/Music/track_33.aac,0,audio/aac,4,Music,shallow,,False,,True,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+app.py,/home/user/Projects/Game Dev/app.py,0,text/x-python,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+mix_46.mp3,/home/user/Music/Singles/Subfolder_1/Subfolder_4/mix_46.mp3,0,audio/mpeg,7,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+meeting_2025_01.pdf,/home/user/Documents/Invoices/meeting_2025_01.pdf,0,application/pdf,5,Invoices,deep,,False,,True,False,3,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+document_449.yml,/home/user/Projects/Python/document_449.yml,0,application/x-yaml,5,Python,deep,,False,,False,False,2,tiny,code,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+middleware.java,/home/user/Projects/Game Dev/middleware.java,0,text/x-java,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+export_721.zip,/home/user/Downloads/Browser Downloads/Subfolder_1/export_721.zip,0,application/zip,6,Subfolder_1,deep,,False,,False,False,2,tiny,archive,False,1,0,19,Subfolder_1 (3 types),10,safe,zero_byte_file
+config.c,/home/user/Projects/Game Dev/config.c,0,text/x-csrc,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+export_460.msi,/home/user/Downloads/export_460.msi,0,application/x-msi,4,Downloads,shallow,,False,,False,False,2,tiny,application,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+document_395.sh,/home/user/Projects/document_395.sh,0,application/x-sh,4,Projects,shallow,,False,,True,False,2,tiny,code,False,1,0,45,Projects (17 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+view.php,/home/user/Projects/view.php,0,application/x-php,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+file_345.rar,/home/user/Downloads/Compressed/file_345.rar,0,application/x-rar-compressed,5,Compressed,deep,,False,,True,False,2,tiny,archive,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+controller.py,/home/user/Projects/Tools/controller.py,0,text/x-python,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+test.rb,/home/user/Projects/Tools/Subfolder_5/test.rb,0,text/x-ruby,6,Subfolder_5,deep,,False,,False,True,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+analysis_2025_02.docx,/home/user/Documents/Invoices/analysis_2025_02.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Invoices,deep,,False,,True,False,3,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+document_386.json,/home/user/Projects/Archive/document_386.json,0,application/json,5,Archive,deep,,False,,True,False,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+model.ts,/home/user/Projects/WebDev/model.ts,0,application/octet-stream,5,WebDev,deep,,False,,False,False,1,tiny,executable,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+export_441.xls,/home/user/Documents/export_441.xls,0,application/vnd.ms-excel,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+file_948.sh,/home/user/Projects/Tools/file_948.sh,0,application/x-sh,5,Tools,deep,,False,,False,False,2,tiny,code,False,1,0,54,Tools (10 types),60,high,"dangerous_extension,zero_byte_file"
+file_172.sh,/home/user/Projects/file_172.sh,0,application/x-sh,4,Projects,shallow,,False,,True,False,2,tiny,code,False,1,0,45,Projects (17 types),60,high,"dangerous_extension,zero_byte_file"
+document_315.sqlite,/home/user/Documents/document_315.sqlite,0,application/x-sqlite3,4,Documents,shallow,,False,,True,False,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+banner_44.bmp,/home/user/Pictures/Raw/banner_44.bmp,0,image/bmp,5,Raw,deep,,False,,False,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+wallpaper_78.ico,/home/user/Pictures/wallpaper_78.ico,0,image/x-icon,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+analysis_2022_03.docx,/home/user/Documents/analysis_2022_03.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+tutorial_38.mp4,/home/user/Videos/Tutorials/tutorial_38.mp4,0,video/mp4,5,Tutorials,deep,,False,,True,False,2,tiny,video,False,1,0,64,Tutorials (4 types),10,safe,zero_byte_file
+IMG_9880.ico,/home/user/Pictures/Wallpapers/Subfolder_2/Subfolder_4/IMG_9880.ico,0,image/x-icon,7,Subfolder_4,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+track_35.mp3,/home/user/Music/Pop/track_35.mp3,0,audio/mpeg,5,Pop,deep,,False,,True,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+controller.java,/home/user/Projects/controller.java,0,text/x-java,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+middleware.rs,/home/user/Projects/Game Dev/Subfolder_3/Subfolder_3/middleware.rs,0,text/x-rust,7,Subfolder_3,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+backup_945.log,/home/user/Documents/Taxes/backup_945.log,0,text/plain,5,Taxes,deep,,False,,False,True,2,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+VID_13762.flv,/home/user/Videos/Projects/VID_13762.flv,0,video/x-flv,5,Projects,deep,,False,,True,False,2,tiny,video,False,1,0,62,Projects (2 types),10,safe,zero_byte_file
+document_524.rar,/home/user/Downloads/Browser Downloads/Subfolder_2/document_524.rar,0,application/x-rar-compressed,6,Subfolder_2,deep,,False,,False,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+footage_1.mov,/home/user/Videos/footage_1.mov,0,video/quicktime,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+export_655.sh,/home/user/Projects/Mobile Apps/Subfolder_4/export_655.sh,0,application/x-sh,6,Subfolder_4,deep,,False,,False,False,2,tiny,code,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+podcast_18.flac,/home/user/Music/Singles/podcast_18.flac,0,audio/flac,5,Singles,deep,,False,,True,False,2,tiny,audio,False,1,0,32,Singles (6 types),10,safe,zero_byte_file
+temp_305.log,/home/user/Documents/Work/temp_305.log,0,text/plain,5,Work,deep,,False,,True,True,2,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+model.java,/home/user/Projects/Archive/model.java,0,text/x-java,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+temp_991.yml,/home/user/Projects/WebDev/temp_991.yml,0,application/x-yaml,5,WebDev,deep,,False,,False,True,2,tiny,code,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+thumbnail_89.png,/home/user/Pictures/Camera Roll/Subfolder_4/Subfolder_4/thumbnail_89.png,0,image/png,7,Subfolder_4,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+video_23.mkv,/home/user/Videos/Projects/video_23.mkv,0,video/x-matroska,5,Projects,deep,,False,,True,False,2,tiny,video,False,1,0,62,Projects (2 types),10,safe,zero_byte_file
+plan_2024_11.pdf,/home/user/Documents/Taxes/plan_2024_11.pdf,0,application/pdf,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+demo_10.webm,/home/user/Videos/Home Videos/demo_10.webm,0,video/webm,5,Home Videos,deep,,False,,True,True,2,tiny,video,False,1,0,60,Home Videos (4 types),10,safe,zero_byte_file
+file_506.xlsx,/home/user/Documents/file_506.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+recording_71.aac,/home/user/Music/recording_71.aac,0,audio/aac,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+guide_2022_03.docx,/home/user/Documents/Contracts/guide_2022_03.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Contracts,deep,,False,,True,False,3,tiny,document,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+tutorial_1.wmv,/home/user/Videos/tutorial_1.wmv,0,video/x-ms-wmv,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+podcast_49.wav,/home/user/Music/Jazz/Subfolder_5/podcast_49.wav,0,audio/wav,6,Subfolder_5,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+podcast_54.wma,/home/user/Music/Electronic/Subfolder_2/podcast_54.wma,0,audio/x-ms-wma,6,Subfolder_2,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+backup_403.dmg,/home/user/Downloads/backup_403.dmg,0,application/octet-stream,4,Downloads,shallow,,False,,False,True,2,tiny,executable,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+document_246.sql,/home/user/Projects/Archive/document_246.sql,0,application/sql,5,Archive,deep,,False,,True,False,2,tiny,database,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+utils.rb,/home/user/Projects/Scripts/utils.rb,0,text/x-ruby,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+file_294.apk,/home/user/Downloads/Temp/Subfolder_4/Subfolder_4/file_294.apk,0,application/vnd.android.package-archive,7,Subfolder_4,deep,,False,,True,False,2,tiny,archive,False,1,0,,,100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+file_557.7z,/home/user/Downloads/Temp/file_557.7z,0,application/x-7z-compressed,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+mix_61.aac,/home/user/Music/Rock/mix_61.aac,0,audio/aac,5,Rock,deep,,False,,False,False,2,tiny,audio,False,1,0,30,Rock (5 types),10,safe,zero_byte_file
+meeting_2025_11.rtf,/home/user/Documents/meeting_2025_11.rtf,0,application/rtf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+icon_99.webp,/home/user/Pictures/Family/icon_99.webp,0,image/webp,5,Family,deep,,False,,False,False,2,tiny,image,False,1,0,38,Family (5 types),10,safe,zero_byte_file
+temp_22.sqlite,/home/user/Documents/temp_22.sqlite,0,application/x-sqlite3,4,Documents,shallow,,False,,True,True,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+export_618.sh,/home/user/Projects/Mobile Apps/Subfolder_4/export_618.sh,0,application/x-sh,6,Subfolder_4,deep,,False,,False,False,2,tiny,code,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+data_513.ini,/home/user/Documents/Presentations/Subfolder_1/data_513.ini,0,text/plain,6,Subfolder_1,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+file_310.gz,/home/user/Downloads/file_310.gz,0,application/gzip,4,Downloads,shallow,,False,,True,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+recording_32.wma,/home/user/Music/Playlists/recording_32.wma,0,audio/x-ms-wma,5,Playlists,deep,,False,,True,False,2,tiny,audio,False,1,0,27,Playlists (3 types),10,safe,zero_byte_file
+temp_357.xlsx,/home/user/Documents/Notes/temp_357.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,5,Notes,deep,,False,,True,True,2,tiny,document,False,1,0,6,Notes (6 types),10,safe,zero_byte_file
+export_239.yaml,/home/user/Projects/Archive/export_239.yaml,0,application/x-yaml,5,Archive,deep,,False,,True,False,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+summary_2022_01.pdf,/home/user/Documents/Taxes/Subfolder_4/Subfolder_3/summary_2022_01.pdf,0,application/pdf,7,Subfolder_3,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+proposal_2024_01.docx,/home/user/Documents/Invoices/Subfolder_1/proposal_2024_01.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,6,Subfolder_1,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+main.html,/home/user/Projects/Python/main.html,0,text/html,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+clip_39.webm,/home/user/Videos/clip_39.webm,0,video/webm,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+index.css,/home/user/Projects/Mobile Apps/index.css,0,text/css,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+main.cpp,/home/user/Projects/Mobile Apps/Subfolder_5/Subfolder_5/main.cpp,0,text/x-c++src,7,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+middleware.js,/home/user/Projects/Tools/middleware.js,0,application/javascript,5,Tools,deep,,False,,False,False,1,tiny,code,False,1,0,54,Tools (10 types),60,high,"dangerous_extension,zero_byte_file"
+beat_77.wma,/home/user/Music/Pop/beat_77.wma,0,audio/x-ms-wma,5,Pop,deep,,False,,False,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+data_738.sql,/home/user/Projects/Tools/data_738.sql,0,application/sql,5,Tools,deep,,False,,False,False,2,tiny,database,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+data_132.xls,/home/user/Documents/data_132.xls,0,application/vnd.ms-excel,4,Documents,shallow,,False,,True,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+DSC_4217.jpg,/home/user/Pictures/Portraits/DSC_4217.jpg,0,image/jpeg,5,Portraits,deep,,False,,False,False,2,tiny,image,False,1,0,40,Portraits (4 types),10,safe,zero_byte_file
+recording_6.aac,/home/user/Music/Singles/recording_6.aac,0,audio/aac,5,Singles,deep,,False,,False,False,2,tiny,audio,False,1,0,32,Singles (6 types),10,safe,zero_byte_file
+controller.go,/home/user/Projects/Mobile Apps/controller.go,0,text/x-go,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+backup_659.rar,/home/user/Downloads/Browser Downloads/backup_659.rar,0,application/x-rar-compressed,5,Browser Downloads,deep,,False,,False,True,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),10,safe,zero_byte_file
+component.html,/home/user/Projects/Scripts/Subfolder_3/Subfolder_2/component.html,0,text/html,7,Subfolder_2,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+mix_50.ogg,/home/user/Music/mix_50.ogg,0,audio/ogg,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+app.rb,/home/user/Projects/Mobile Apps/app.rb,0,text/x-ruby,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+view.go,/home/user/Projects/Archive/view.go,0,text/x-go,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+service.py,/home/user/Projects/Python/Subfolder_5/service.py,0,text/x-python,6,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,51,Subfolder_5 (4 types),10,safe,zero_byte_file
+notes_2021_12.docx,/home/user/Documents/notes_2021_12.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+backup_332.yaml,/home/user/Projects/Mobile Apps/Subfolder_5/Subfolder_1/backup_332.yaml,0,application/x-yaml,7,Subfolder_1,deep,,False,,True,True,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+document_778.xlsx,/home/user/Documents/Invoices/document_778.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,5,Invoices,deep,,False,,False,False,2,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+handler.php,/home/user/Projects/WebDev/handler.php,0,application/x-php,5,WebDev,deep,,False,,False,False,1,tiny,code,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+utils.rb,/home/user/Projects/Scripts/utils.rb,0,text/x-ruby,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+handler.css,/home/user/Projects/WebDev/Subfolder_3/Subfolder_2/handler.css,0,text/css,7,Subfolder_2,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+summary_2021_01.doc,/home/user/Documents/summary_2021_01.doc,0,application/msword,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+backup_246.apk,/home/user/Downloads/Installers/backup_246.apk,0,application/vnd.android.package-archive,5,Installers,deep,,False,,True,True,2,tiny,archive,False,1,0,21,Installers (8 types),60,high,"dangerous_extension,zero_byte_file"
+data_989.tiff,/home/user/Pictures/Screenshots/data_989.tiff,0,image/tiff,5,Screenshots,deep,,False,,False,False,2,tiny,image,False,1,0,42,Screenshots (5 types),10,safe,zero_byte_file
+presentation_31.webm,/home/user/Videos/presentation_31.webm,0,video/webm,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+backup_686.zip,/home/user/Downloads/Installers/backup_686.zip,0,application/zip,5,Installers,deep,,False,,False,True,2,tiny,archive,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+footage_11.flv,/home/user/Videos/footage_11.flv,0,video/x-flv,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+summary_2025_07.doc,/home/user/Documents/Work/summary_2025_07.doc,0,application/msword,5,Work,deep,,False,,True,False,3,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+icon_48.gif,/home/user/Pictures/Screenshots/Subfolder_4/icon_48.gif,0,image/gif,6,Subfolder_4,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+agenda_2020_06.txt,/home/user/Documents/Templates/agenda_2020_06.txt,0,text/plain,5,Templates,deep,,False,,True,False,3,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+VID_60669.flv,/home/user/Videos/Archive/Subfolder_1/Subfolder_4/VID_60669.flv,0,video/x-flv,7,Subfolder_4,deep,,False,,False,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+config.rs,/home/user/Projects/Archive/config.rs,0,text/x-rust,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+specification_2024_09.odt,/home/user/Documents/Invoices/specification_2024_09.odt,0,application/vnd.oasis.opendocument.text,5,Invoices,deep,,False,,True,False,3,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+episode_78.wav,/home/user/Music/Playlists/episode_78.wav,0,audio/wav,5,Playlists,deep,,False,,False,False,2,tiny,audio,False,1,0,27,Playlists (3 types),10,safe,zero_byte_file
+service.c,/home/user/Projects/Game Dev/service.c,0,text/x-csrc,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+video_39.flv,/home/user/Videos/video_39.flv,0,video/x-flv,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+client.css,/home/user/Projects/Archive/client.css,0,text/css,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+controller.java,/home/user/Projects/Scripts/Subfolder_2/Subfolder_4/controller.java,0,text/x-java,7,Subfolder_4,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+IMG_1494.bmp,/home/user/Pictures/Portraits/IMG_1494.bmp,0,image/bmp,5,Portraits,deep,,False,,True,False,2,tiny,image,False,1,0,40,Portraits (4 types),10,safe,zero_byte_file
+model.cpp,/home/user/Projects/Game Dev/model.cpp,0,text/x-c++src,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+summary_2025_03.rtf,/home/user/Documents/Contracts/summary_2025_03.rtf,0,application/rtf,5,Contracts,deep,,False,,True,False,3,tiny,document,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+recording_60.m4a,/home/user/Music/Classical/Subfolder_4/recording_60.m4a,0,audio/mp4,6,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+video_11.flv,/home/user/Videos/Clips/video_11.flv,0,video/x-flv,5,Clips,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+invoice_2020_08.rtf,/home/user/Documents/invoice_2020_08.rtf,0,application/rtf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+budget_2024_06.txt,/home/user/Documents/Reports/budget_2024_06.txt,0,text/plain,5,Reports,deep,,False,,True,False,3,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+export_255.rar,/home/user/Downloads/Temp/export_255.rar,0,application/x-rar-compressed,5,Temp,deep,,False,,True,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+recording_85.m4a,/home/user/Music/Classical/recording_85.m4a,0,audio/mp4,5,Classical,deep,,False,,False,False,2,tiny,audio,False,1,0,25,Classical (5 types),10,safe,zero_byte_file
+contract_2022_08.txt,/home/user/Documents/contract_2022_08.txt,0,text/plain,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+backup_780.gz,/home/user/Downloads/Installers/backup_780.gz,0,application/gzip,5,Installers,deep,,False,,False,True,2,tiny,archive,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+movie_34.avi,/home/user/Videos/Archive/Subfolder_1/movie_34.avi,0,video/x-msvideo,6,Subfolder_1,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+api.cpp,/home/user/Projects/api.cpp,0,text/x-c++src,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+file_796.xml,/home/user/Projects/file_796.xml,0,application/xml,4,Projects,shallow,,False,,False,False,2,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+summary_2023_01.txt,/home/user/Documents/Personal/summary_2023_01.txt,0,text/plain,5,Personal,deep,,False,,True,False,3,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+backup_465.db,/home/user/Documents/backup_465.db,0,application/x-sqlite3,4,Documents,shallow,,False,,False,True,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+contract_2020_07.docx,/home/user/Documents/contract_2020_07.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+footage_24.avi,/home/user/Videos/Recordings/footage_24.avi,0,video/x-msvideo,5,Recordings,deep,,False,,True,False,2,tiny,video,False,1,0,63,Recordings (3 types),10,safe,zero_byte_file
+IMG_4984.ico,/home/user/Pictures/IMG_4984.ico,0,image/x-icon,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+client.java,/home/user/Projects/WebDev/Subfolder_1/Subfolder_1/client.java,0,text/x-java,7,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+export_768.msi,/home/user/Downloads/export_768.msi,0,application/x-msi,4,Downloads,shallow,,False,,False,False,2,tiny,application,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+temp_881.xls,/home/user/Documents/Archives/temp_881.xls,0,application/vnd.ms-excel,5,Archives,deep,,False,,False,True,2,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+mix_39.ogg,/home/user/Music/mix_39.ogg,0,audio/ogg,4,Music,shallow,,False,,True,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+podcast_72.ogg,/home/user/Music/Classical/podcast_72.ogg,0,audio/ogg,5,Classical,deep,,False,,False,False,2,tiny,audio,False,1,0,25,Classical (5 types),10,safe,zero_byte_file
+VID_39917.mp4,/home/user/Videos/Exports/VID_39917.mp4,0,video/mp4,5,Exports,deep,,False,,True,False,2,tiny,video,False,1,0,59,Exports (4 types),10,safe,zero_byte_file
+DSC_2956.jpg,/home/user/Pictures/Raw/DSC_2956.jpg,0,image/jpeg,5,Raw,deep,,False,,True,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+backup_334.rar,/home/user/Downloads/backup_334.rar,0,application/x-rar-compressed,4,Downloads,shallow,,False,,True,True,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+file_591.tiff,/home/user/Pictures/file_591.tiff,0,image/tiff,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+proposal_2022_10.rtf,/home/user/Documents/proposal_2022_10.rtf,0,application/rtf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+config.c,/home/user/Projects/Game Dev/config.c,0,text/x-csrc,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+utils.js,/home/user/Projects/utils.js,0,application/javascript,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),60,high,"dangerous_extension,zero_byte_file"
+export_981.yml,/home/user/Projects/WebDev/export_981.yml,0,application/x-yaml,5,WebDev,deep,,False,,False,False,2,tiny,code,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+file_956.zip,/home/user/Downloads/Browser Downloads/file_956.zip,0,application/zip,5,Browser Downloads,deep,,False,,False,False,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),10,safe,zero_byte_file
+export_400.apk,/home/user/Downloads/Temp/export_400.apk,0,application/vnd.android.package-archive,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+recording_14.ogg,/home/user/Music/Rock/recording_14.ogg,0,audio/ogg,5,Rock,deep,,False,,True,False,2,tiny,audio,False,1,0,30,Rock (5 types),10,safe,zero_byte_file
+mix_7.mp3,/home/user/Music/Rock/Subfolder_4/mix_7.mp3,0,audio/mpeg,6,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,31,Subfolder_4 (3 types),10,safe,zero_byte_file
+wallpaper_61.ico,/home/user/Pictures/Screenshots/wallpaper_61.ico,0,image/x-icon,5,Screenshots,deep,,False,,False,False,2,tiny,image,False,1,0,42,Screenshots (5 types),10,safe,zero_byte_file
+backup_740.log,/home/user/Documents/backup_740.log,0,text/plain,4,Documents,shallow,,False,,False,True,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+analysis_2023_04.txt,/home/user/Documents/analysis_2023_04.txt,0,text/plain,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+file_260.dmg,/home/user/Downloads/file_260.dmg,0,application/octet-stream,4,Downloads,shallow,,False,,True,False,2,tiny,executable,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+notes_2023_08.doc,/home/user/Documents/Work/notes_2023_08.doc,0,application/msword,5,Work,deep,,False,,True,False,3,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+banner_76.gif,/home/user/Pictures/banner_76.gif,0,image/gif,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+letter_2020_04.pdf,/home/user/Documents/Spreadsheets/letter_2020_04.pdf,0,application/pdf,5,Spreadsheets,deep,,False,,True,False,3,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+controller.php,/home/user/Projects/Game Dev/Subfolder_4/controller.php,0,application/x-php,6,Subfolder_4,deep,,False,,False,False,1,tiny,code,False,1,0,,,10,safe,zero_byte_file
+middleware.java,/home/user/Projects/Scripts/middleware.java,0,text/x-java,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+export_225.xls,/home/user/Documents/Archives/export_225.xls,0,application/vnd.ms-excel,5,Archives,deep,,False,,True,False,2,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+handler.java,/home/user/Projects/WebDev/handler.java,0,text/x-java,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+export_124.msi,/home/user/Downloads/Installers/export_124.msi,0,application/x-msi,5,Installers,deep,,False,,True,False,2,tiny,application,False,1,0,21,Installers (8 types),60,high,"dangerous_extension,zero_byte_file"
+temp_55.db,/home/user/Documents/Templates/temp_55.db,0,application/x-sqlite3,5,Templates,deep,,False,,False,True,2,tiny,database,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+handler.cpp,/home/user/Projects/Tools/handler.cpp,0,text/x-c++src,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+export_944.rar,/home/user/Downloads/Installers/Subfolder_4/export_944.rar,0,application/x-rar-compressed,6,Subfolder_4,deep,,False,,False,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+export_530.ppt,/home/user/Documents/Reports/export_530.ppt,0,application/vnd.ms-powerpoint,5,Reports,deep,,False,,False,False,2,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+export_513.xls,/home/user/Documents/Notes/export_513.xls,0,application/vnd.ms-excel,5,Notes,deep,,False,,False,False,2,tiny,document,False,1,0,6,Notes (6 types),10,safe,zero_byte_file
+contract_2025_06.doc,/home/user/Documents/Invoices/contract_2025_06.doc,0,application/msword,5,Invoices,deep,,False,,True,False,3,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+IMG_6323.png,/home/user/Pictures/Landscape/IMG_6323.png,0,image/png,5,Landscape,deep,,False,,False,False,2,tiny,image,False,1,0,39,Landscape (5 types),10,safe,zero_byte_file
+middleware.c,/home/user/Projects/middleware.c,0,text/x-csrc,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+main.java,/home/user/Projects/Game Dev/main.java,0,text/x-java,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+client.ts,/home/user/Projects/client.ts,0,application/octet-stream,4,Projects,shallow,,False,,False,False,1,tiny,executable,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+temp_83.exe,/home/user/Downloads/Installers/temp_83.exe,0,application/x-msdownload,5,Installers,deep,,False,,False,True,2,tiny,executable,False,1,0,21,Installers (8 types),60,high,"dangerous_extension,zero_byte_file"
+audio_93.flac,/home/user/Music/Singles/audio_93.flac,0,audio/flac,5,Singles,deep,,False,,False,False,2,tiny,audio,False,1,0,32,Singles (6 types),10,safe,zero_byte_file
+icon_72.bmp,/home/user/Pictures/Edited/Subfolder_2/Subfolder_5/icon_72.bmp,0,image/bmp,7,Subfolder_5,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+main.cpp,/home/user/Projects/WebDev/main.cpp,0,text/x-c++src,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+document_378.ini,/home/user/Documents/Reports/document_378.ini,0,text/plain,5,Reports,deep,,False,,True,False,2,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+utils.rs,/home/user/Projects/utils.rs,0,text/x-rust,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+backup_811.yaml,/home/user/Projects/backup_811.yaml,0,application/x-yaml,4,Projects,shallow,,False,,False,True,2,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+song_93.ogg,/home/user/Music/Rock/Subfolder_2/Subfolder_4/song_93.ogg,0,audio/ogg,7,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+backup_908.ini,/home/user/Documents/Contracts/backup_908.ini,0,text/plain,5,Contracts,deep,,False,,False,True,2,tiny,document,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+proposal_2021_02.pdf,/home/user/Documents/Presentations/Subfolder_3/proposal_2021_02.pdf,0,application/pdf,6,Subfolder_3,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+icon_77.png,/home/user/Pictures/Events/Subfolder_5/icon_77.png,0,image/png,6,Subfolder_5,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+document_820.bat,/home/user/Documents/document_820.bat,0,application/x-bat,4,Documents,shallow,,False,,False,False,2,tiny,application,False,1,0,1,Documents (17 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+image_3.png,/home/user/Pictures/Vacation/image_3.png,0,image/png,5,Vacation,deep,,False,,True,False,2,tiny,image,False,1,0,43,Vacation (5 types),10,safe,zero_byte_file
+podcast_23.m4a,/home/user/Music/Pop/Subfolder_5/Subfolder_5/podcast_23.m4a,0,audio/mp4,7,Subfolder_5,deep,,False,,True,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+IMG_9007.gif,/home/user/Pictures/IMG_9007.gif,0,image/gif,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+budget_2025_02.odt,/home/user/Documents/Taxes/budget_2025_02.odt,0,application/vnd.oasis.opendocument.text,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+icon_99.svg,/home/user/Pictures/Screenshots/icon_99.svg,0,image/svg+xml,5,Screenshots,deep,,False,,False,False,2,tiny,image,False,1,0,42,Screenshots (5 types),10,safe,zero_byte_file
+handler.rb,/home/user/Projects/Game Dev/handler.rb,0,text/x-ruby,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+controller.java,/home/user/Projects/Game Dev/controller.java,0,text/x-java,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+tutorial_49.mkv,/home/user/Videos/tutorial_49.mkv,0,video/x-matroska,4,Videos,shallow,,False,,False,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+IMG_7270.ico,/home/user/Pictures/Landscape/IMG_7270.ico,0,image/x-icon,5,Landscape,deep,,False,,False,False,2,tiny,image,False,1,0,39,Landscape (5 types),10,safe,zero_byte_file
+document_591.sql,/home/user/Projects/Scripts/document_591.sql,0,application/sql,5,Scripts,deep,,False,,False,False,2,tiny,database,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+utils.go,/home/user/Projects/Data Science/utils.go,0,text/x-go,5,Data Science,deep,,False,,False,False,1,tiny,document,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+backup_423.ppt,/home/user/Documents/Research/backup_423.ppt,0,application/vnd.ms-powerpoint,5,Research,deep,,False,,False,True,2,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+temp_212.sqlite,/home/user/Documents/Personal/temp_212.sqlite,0,application/x-sqlite3,5,Personal,deep,,False,,True,True,2,tiny,database,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+service.js,/home/user/Projects/Archive/Subfolder_4/Subfolder_5/service.js,0,application/javascript,7,Subfolder_5,deep,,False,,False,False,1,tiny,code,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+episode_61.mp3,/home/user/Music/Electronic/episode_61.mp3,0,audio/mpeg,5,Electronic,deep,,False,,False,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+file_156.tiff,/home/user/Pictures/Edited/file_156.tiff,0,image/tiff,5,Edited,deep,,False,,True,False,2,tiny,image,False,1,0,36,Edited (6 types),10,safe,zero_byte_file
+report_2024_04.docx,/home/user/Documents/Templates/report_2024_04.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Templates,deep,,False,,True,False,3,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+wallpaper_41.ico,/home/user/Pictures/Vacation/wallpaper_41.ico,0,image/x-icon,5,Vacation,deep,,False,,False,False,2,tiny,image,False,1,0,43,Vacation (5 types),10,safe,zero_byte_file
+index.php,/home/user/Projects/Tools/index.php,0,application/x-php,5,Tools,deep,,False,,False,False,1,tiny,code,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+component.rb,/home/user/Projects/Scripts/component.rb,0,text/x-ruby,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+index.js,/home/user/Projects/Data Science/index.js,0,application/javascript,5,Data Science,deep,,False,,False,False,1,tiny,code,False,1,0,47,Data Science (12 types),60,high,"dangerous_extension,zero_byte_file"
+IMG_1615.jpg,/home/user/Pictures/Events/IMG_1615.jpg,0,image/jpeg,5,Events,deep,,False,,True,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+analysis_2021_12.docx,/home/user/Documents/Taxes/analysis_2021_12.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+export_149.conf,/home/user/Documents/Archives/export_149.conf,0,text/plain,5,Archives,deep,,False,,True,False,2,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+export_225.yaml,/home/user/Projects/Scripts/Subfolder_1/export_225.yaml,0,application/x-yaml,6,Subfolder_1,deep,,False,,True,False,2,tiny,code,False,1,0,53,Subfolder_1 (3 types),10,safe,zero_byte_file
+index.rs,/home/user/Projects/WebDev/Subfolder_4/index.rs,0,text/x-rust,6,Subfolder_4,deep,,False,,False,False,1,tiny,document,False,1,0,56,Subfolder_4 (3 types),10,safe,zero_byte_file
+mix_69.wav,/home/user/Music/Rock/Subfolder_3/Subfolder_4/mix_69.wav,0,audio/wav,7,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+temp_318.yml,/home/user/Projects/Mobile Apps/temp_318.yml,0,application/x-yaml,5,Mobile Apps,deep,,False,,True,True,2,tiny,code,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+backup_55.7z,/home/user/Downloads/Temp/Subfolder_3/backup_55.7z,0,application/x-7z-compressed,6,Subfolder_3,deep,,False,,False,True,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+podcast_60.wma,/home/user/Music/Rock/Subfolder_4/podcast_60.wma,0,audio/x-ms-wma,6,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,31,Subfolder_4 (3 types),10,safe,zero_byte_file
+middleware.py,/home/user/Projects/Archive/Subfolder_4/Subfolder_2/middleware.py,0,text/x-python,7,Subfolder_2,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+helper.c,/home/user/Projects/helper.c,0,text/x-csrc,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+beat_66.flac,/home/user/Music/Albums/beat_66.flac,0,audio/flac,5,Albums,deep,,False,,False,False,2,tiny,audio,False,1,0,24,Albums (4 types),10,safe,zero_byte_file
+recording_21.wav,/home/user/Music/Pop/recording_21.wav,0,audio/wav,5,Pop,deep,,False,,True,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+api.java,/home/user/Projects/Python/Subfolder_4/Subfolder_5/api.java,0,text/x-java,7,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+backup_720.xlsx,/home/user/Documents/Taxes/backup_720.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,5,Taxes,deep,,False,,False,True,2,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+export_184.pptx,/home/user/Documents/Personal/export_184.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Personal,deep,,False,,True,False,2,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+component.go,/home/user/Projects/Tools/Subfolder_1/component.go,0,text/x-go,6,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+service.js,/home/user/Projects/Game Dev/Subfolder_4/Subfolder_5/service.js,0,application/javascript,7,Subfolder_5,deep,,False,,False,False,1,tiny,code,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+export_448.sqlite,/home/user/Documents/Spreadsheets/export_448.sqlite,0,application/x-sqlite3,5,Spreadsheets,deep,,False,,False,False,2,tiny,database,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+controller.js,/home/user/Projects/Game Dev/Subfolder_3/Subfolder_3/controller.js,0,application/javascript,7,Subfolder_3,deep,,False,,False,False,1,tiny,code,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+screenshot_64.webp,/home/user/Pictures/screenshot_64.webp,0,image/webp,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+component.html,/home/user/Projects/Game Dev/component.html,0,text/html,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+song_94.wma,/home/user/Music/Pop/Subfolder_4/Subfolder_4/song_94.wma,0,audio/x-ms-wma,7,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+controller.js,/home/user/Projects/Python/Subfolder_5/controller.js,0,application/javascript,6,Subfolder_5,deep,,False,,False,False,1,tiny,code,False,1,0,51,Subfolder_5 (4 types),60,high,"dangerous_extension,zero_byte_file"
+backup_157.ini,/home/user/Documents/Spreadsheets/backup_157.ini,0,text/plain,5,Spreadsheets,deep,,False,,True,True,2,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+episode_54.m4a,/home/user/Music/episode_54.m4a,0,audio/mp4,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+song_93.ogg,/home/user/Music/Classical/Subfolder_2/Subfolder_3/song_93.ogg,0,audio/ogg,7,Subfolder_3,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+document_748.pptx,/home/user/Documents/Notes/document_748.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Notes,deep,,False,,False,False,2,tiny,document,False,1,0,6,Notes (6 types),10,safe,zero_byte_file
+memo_2021_12.pdf,/home/user/Documents/Spreadsheets/memo_2021_12.pdf,0,application/pdf,5,Spreadsheets,deep,,False,,True,False,3,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+analysis_2020_10.txt,/home/user/Documents/Spreadsheets/analysis_2020_10.txt,0,text/plain,5,Spreadsheets,deep,,False,,True,False,3,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+file_841.xls,/home/user/Documents/Reports/file_841.xls,0,application/vnd.ms-excel,5,Reports,deep,,False,,False,False,2,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+export_826.msi,/home/user/Downloads/export_826.msi,0,application/x-msi,4,Downloads,shallow,,False,,False,False,2,tiny,application,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+thumbnail_60.bmp,/home/user/Pictures/Archive/thumbnail_60.bmp,0,image/bmp,5,Archive,deep,,False,,False,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+document_85.exe,/home/user/Downloads/document_85.exe,0,application/x-msdownload,4,Downloads,shallow,,False,,False,False,2,tiny,executable,False,1,0,17,Downloads (9 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+footage_16.mkv,/home/user/Videos/Exports/footage_16.mkv,0,video/x-matroska,5,Exports,deep,,False,,True,False,2,tiny,video,False,1,0,59,Exports (4 types),10,safe,zero_byte_file
+middleware.js,/home/user/Projects/WebDev/middleware.js,0,application/javascript,5,WebDev,deep,,False,,False,False,1,tiny,code,False,1,0,55,WebDev (11 types),60,high,"dangerous_extension,zero_byte_file"
+whitepaper_2021_07.docx,/home/user/Documents/Archives/whitepaper_2021_07.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Archives,deep,,False,,True,False,3,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+wallpaper_58.svg,/home/user/Pictures/Family/Subfolder_3/Subfolder_3/wallpaper_58.svg,0,image/svg+xml,7,Subfolder_3,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+track_25.m4a,/home/user/Music/Pop/track_25.m4a,0,audio/mp4,5,Pop,deep,,False,,True,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+recording_17.avi,/home/user/Videos/Archive/recording_17.avi,0,video/x-msvideo,5,Archive,deep,,False,,True,False,2,tiny,video,False,1,0,58,Archive (3 types),10,safe,zero_byte_file
+file_398.yaml,/home/user/Projects/Game Dev/file_398.yaml,0,application/x-yaml,5,Game Dev,deep,,False,,True,False,2,tiny,code,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+backup_454.xls,/home/user/Documents/Receipts/backup_454.xls,0,application/vnd.ms-excel,5,Receipts,deep,,False,,False,True,2,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+backup_593.xls,/home/user/Documents/backup_593.xls,0,application/vnd.ms-excel,4,Documents,shallow,,False,,False,True,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+export_174.tiff,/home/user/Pictures/export_174.tiff,0,image/tiff,4,Pictures,shallow,,False,,True,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+middleware.go,/home/user/Projects/WebDev/Subfolder_3/Subfolder_1/middleware.go,0,text/x-go,7,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+document_422.tar,/home/user/Downloads/Installers/Subfolder_3/Subfolder_2/document_422.tar,0,application/x-tar,7,Subfolder_2,deep,,False,,False,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+index.html,/home/user/Projects/Archive/index.html,0,text/html,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+temp_595.ppt,/home/user/Documents/temp_595.ppt,0,application/vnd.ms-powerpoint,4,Documents,shallow,,False,,False,True,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+view.c,/home/user/Projects/Game Dev/view.c,0,text/x-csrc,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+service.go,/home/user/Projects/service.go,0,text/x-go,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+export_483.db,/home/user/Documents/export_483.db,0,application/x-sqlite3,4,Documents,shallow,,False,,False,False,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+pic_63.ico,/home/user/Pictures/Archive/pic_63.ico,0,image/x-icon,5,Archive,deep,,False,,False,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+temp_38.conf,/home/user/Documents/Personal/temp_38.conf,0,text/plain,5,Personal,deep,,False,,True,True,2,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+IMG_2759.ico,/home/user/Pictures/Screenshots/Subfolder_2/IMG_2759.ico,0,image/x-icon,6,Subfolder_2,deep,,False,,True,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+middleware.c,/home/user/Projects/middleware.c,0,text/x-csrc,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+utils.php,/home/user/Projects/Archive/utils.php,0,application/x-php,5,Archive,deep,,False,,False,False,1,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+resume_2022_06.txt,/home/user/Documents/Reports/resume_2022_06.txt,0,text/plain,5,Reports,deep,,False,,True,False,3,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+document_805.xls,/home/user/Documents/Notes/document_805.xls,0,application/vnd.ms-excel,5,Notes,deep,,False,,False,False,2,tiny,document,False,1,0,6,Notes (6 types),10,safe,zero_byte_file
+invoice_2022_04.doc,/home/user/Documents/Taxes/invoice_2022_04.doc,0,application/msword,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+service.go,/home/user/Projects/Scripts/service.go,0,text/x-go,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+utils.css,/home/user/Projects/Data Science/Subfolder_5/Subfolder_5/utils.css,0,text/css,7,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+test.css,/home/user/Projects/Python/Subfolder_1/test.css,0,text/css,6,Subfolder_1,deep,,False,,False,True,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+proposal_2022_09.docx,/home/user/Documents/Spreadsheets/proposal_2022_09.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Spreadsheets,deep,,False,,True,False,3,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+data_957.exe,/home/user/Downloads/Browser Downloads/data_957.exe,0,application/x-msdownload,5,Browser Downloads,deep,,False,,False,False,2,tiny,executable,False,1,0,18,Browser Downloads (7 types),60,high,"dangerous_extension,zero_byte_file"
+guide_2025_04.pdf,/home/user/Documents/guide_2025_04.pdf,0,application/pdf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+backup_548.7z,/home/user/Downloads/Installers/backup_548.7z,0,application/x-7z-compressed,5,Installers,deep,,False,,False,True,2,tiny,archive,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+document_657.json,/home/user/Projects/Archive/document_657.json,0,application/json,5,Archive,deep,,False,,False,False,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+file_994.xlsx,/home/user/Documents/Contracts/Subfolder_1/file_994.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,6,Subfolder_1,deep,,False,,False,False,2,tiny,document,False,1,0,4,Subfolder_1 (2 types),10,safe,zero_byte_file
+service.ts,/home/user/Projects/Python/service.ts,0,application/octet-stream,5,Python,deep,,False,,False,False,1,tiny,executable,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+logo_17.gif,/home/user/Pictures/Camera Roll/Subfolder_4/logo_17.gif,0,image/gif,6,Subfolder_4,deep,,False,,True,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+guide_2023_04.pdf,/home/user/Documents/Taxes/guide_2023_04.pdf,0,application/pdf,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+utils.py,/home/user/Projects/Python/utils.py,0,text/x-python,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+handler.html,/home/user/Projects/Tools/handler.html,0,text/html,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+data_855.conf,/home/user/Documents/Spreadsheets/data_855.conf,0,text/plain,5,Spreadsheets,deep,,False,,False,False,2,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+document_369.tar,/home/user/Downloads/Compressed/Subfolder_3/Subfolder_2/document_369.tar,0,application/x-tar,7,Subfolder_2,deep,,False,,True,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+controller.rb,/home/user/Projects/Scripts/controller.rb,0,text/x-ruby,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+contract_2025_11.pdf,/home/user/Documents/Research/contract_2025_11.pdf,0,application/pdf,5,Research,deep,,False,,True,False,3,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+component.go,/home/user/Projects/Python/Subfolder_5/component.go,0,text/x-go,6,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,51,Subfolder_5 (4 types),10,safe,zero_byte_file
+screenshot_33.png,/home/user/Pictures/Events/screenshot_33.png,0,image/png,5,Events,deep,,False,,True,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+file_2.json,/home/user/Projects/Archive/file_2.json,0,application/json,5,Archive,deep,,False,,True,False,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+temp_263.sh,/home/user/Projects/WebDev/temp_263.sh,0,application/x-sh,5,WebDev,deep,,False,,True,True,2,tiny,code,False,1,0,55,WebDev (11 types),60,high,"dangerous_extension,zero_byte_file"
+thumbnail_66.svg,/home/user/Pictures/Archive/thumbnail_66.svg,0,image/svg+xml,5,Archive,deep,,False,,False,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+backup_303.yaml,/home/user/Projects/Data Science/backup_303.yaml,0,application/x-yaml,5,Data Science,deep,,False,,True,True,2,tiny,code,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+file_458.zip,/home/user/Downloads/Temp/file_458.zip,0,application/zip,5,Temp,deep,,False,,False,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+export_118.xlsx,/home/user/Documents/export_118.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,4,Documents,shallow,,False,,True,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+recording_13.flac,/home/user/Music/Pop/recording_13.flac,0,audio/flac,5,Pop,deep,,False,,True,False,2,tiny,audio,False,1,0,29,Pop (7 types),10,safe,zero_byte_file
+backup_413.xls,/home/user/Documents/Templates/backup_413.xls,0,application/vnd.ms-excel,5,Templates,deep,,False,,False,True,2,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+export_500.cfg,/home/user/Documents/Taxes/export_500.cfg,0,text/plain,5,Taxes,deep,,False,,False,False,2,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+export_582.bat,/home/user/Documents/Invoices/export_582.bat,0,application/x-bat,5,Invoices,deep,,False,,False,False,2,tiny,application,False,1,0,5,Invoices (11 types),60,high,"dangerous_extension,zero_byte_file"
+test.rs,/home/user/Projects/Game Dev/test.rs,0,text/x-rust,5,Game Dev,deep,,False,,False,True,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+export_977.log,/home/user/Documents/export_977.log,0,text/plain,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+model.py,/home/user/Projects/WebDev/model.py,0,text/x-python,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+controller.ts,/home/user/Projects/Mobile Apps/controller.ts,0,application/octet-stream,5,Mobile Apps,deep,,False,,False,False,1,tiny,executable,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+track_73.wav,/home/user/Music/Electronic/track_73.wav,0,audio/wav,5,Electronic,deep,,False,,False,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+controller.php,/home/user/Projects/Tools/controller.php,0,application/x-php,5,Tools,deep,,False,,False,False,1,tiny,code,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+main.ts,/home/user/Projects/Data Science/main.ts,0,application/octet-stream,5,Data Science,deep,,False,,False,False,1,tiny,executable,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+episode_56.wma,/home/user/Music/Singles/episode_56.wma,0,audio/x-ms-wma,5,Singles,deep,,False,,False,False,2,tiny,audio,False,1,0,32,Singles (6 types),10,safe,zero_byte_file
+clip_35.mp4,/home/user/Videos/Exports/Subfolder_3/clip_35.mp4,0,video/mp4,6,Subfolder_3,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+data_535.ppt,/home/user/Documents/Templates/data_535.ppt,0,application/vnd.ms-powerpoint,5,Templates,deep,,False,,False,False,2,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+recording_13.wmv,/home/user/Videos/Recordings/Subfolder_2/Subfolder_3/recording_13.wmv,0,video/x-ms-wmv,7,Subfolder_3,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+data_650.log,/home/user/Documents/Reports/data_650.log,0,text/plain,5,Reports,deep,,False,,False,False,2,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+plan_2022_02.txt,/home/user/Documents/Personal/plan_2022_02.txt,0,text/plain,5,Personal,deep,,False,,True,False,3,tiny,document,False,1,0,7,Personal (8 types),10,safe,zero_byte_file
+logo_56.bmp,/home/user/Pictures/Portraits/logo_56.bmp,0,image/bmp,5,Portraits,deep,,False,,False,False,2,tiny,image,False,1,0,40,Portraits (4 types),10,safe,zero_byte_file
+document_725.bat,/home/user/Documents/Work/document_725.bat,0,application/x-bat,5,Work,deep,,False,,False,False,2,tiny,application,False,1,0,16,Work (9 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+model.go,/home/user/Projects/Python/model.go,0,text/x-go,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+song_27.wav,/home/user/Music/Rock/song_27.wav,0,audio/wav,5,Rock,deep,,False,,True,False,2,tiny,audio,False,1,0,30,Rock (5 types),10,safe,zero_byte_file
+pic_87.jpg,/home/user/Pictures/Camera Roll/pic_87.jpg,0,image/jpeg,5,Camera Roll,deep,,False,,False,False,2,tiny,image,False,1,0,35,Camera Roll (5 types),10,safe,zero_byte_file
+temp_720.xlsx,/home/user/Documents/Reports/temp_720.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,5,Reports,deep,,False,,False,True,2,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+file_859.7z,/home/user/Downloads/file_859.7z,0,application/x-7z-compressed,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+budget_2025_11.rtf,/home/user/Documents/Taxes/Subfolder_4/budget_2025_11.rtf,0,application/rtf,6,Subfolder_4,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+component.java,/home/user/Projects/Mobile Apps/component.java,0,text/x-java,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+index.py,/home/user/Projects/Python/index.py,0,text/x-python,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+backup_401.sql,/home/user/Projects/Game Dev/backup_401.sql,0,application/sql,5,Game Dev,deep,,False,,False,True,2,tiny,database,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+component.cpp,/home/user/Projects/WebDev/component.cpp,0,text/x-c++src,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+export_202.yml,/home/user/Projects/WebDev/export_202.yml,0,application/x-yaml,5,WebDev,deep,,False,,True,False,2,tiny,code,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+component.rs,/home/user/Projects/component.rs,0,text/x-rust,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+pic_6.gif,/home/user/Pictures/Edited/pic_6.gif,0,image/gif,5,Edited,deep,,False,,False,False,2,tiny,image,False,1,0,36,Edited (6 types),10,safe,zero_byte_file
+thumbnail_85.bmp,/home/user/Pictures/Portraits/Subfolder_2/thumbnail_85.bmp,0,image/bmp,6,Subfolder_2,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+pic_84.webp,/home/user/Pictures/pic_84.webp,0,image/webp,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+presentation_20.avi,/home/user/Videos/presentation_20.avi,0,video/x-msvideo,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+service.c,/home/user/Projects/Mobile Apps/Subfolder_5/Subfolder_1/service.c,0,text/x-csrc,7,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+middleware.html,/home/user/Projects/Archive/middleware.html,0,text/html,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+export_216.ppt,/home/user/Documents/export_216.ppt,0,application/vnd.ms-powerpoint,4,Documents,shallow,,False,,True,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+backup_697.log,/home/user/Documents/Work/backup_697.log,0,text/plain,5,Work,deep,,False,,False,True,2,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+data_84.xml,/home/user/Projects/Python/Subfolder_1/data_84.xml,0,application/xml,6,Subfolder_1,deep,,False,,False,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+clip_23.webm,/home/user/Videos/Tutorials/clip_23.webm,0,video/webm,5,Tutorials,deep,,False,,True,False,2,tiny,video,False,1,0,64,Tutorials (4 types),10,safe,zero_byte_file
+clip_29.mov,/home/user/Videos/Clips/Subfolder_4/Subfolder_3/clip_29.mov,0,video/quicktime,7,Subfolder_3,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+temp_66.dmg,/home/user/Downloads/temp_66.dmg,0,application/octet-stream,4,Downloads,shallow,,False,,False,True,2,tiny,executable,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+helper.java,/home/user/Projects/Game Dev/helper.java,0,text/x-java,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+podcast_12.aac,/home/user/Music/Electronic/podcast_12.aac,0,audio/aac,5,Electronic,deep,,False,,True,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+export_249.gz,/home/user/Downloads/export_249.gz,0,application/gzip,4,Downloads,shallow,,False,,True,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+logo_3.bmp,/home/user/Pictures/Family/logo_3.bmp,0,image/bmp,5,Family,deep,,False,,True,False,2,tiny,image,False,1,0,38,Family (5 types),10,safe,zero_byte_file
+data_581.dmg,/home/user/Downloads/Temp/data_581.dmg,0,application/octet-stream,5,Temp,deep,,False,,False,False,2,tiny,executable,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+api.py,/home/user/Projects/Archive/Subfolder_3/api.py,0,text/x-python,6,Subfolder_3,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+data_812.ppt,/home/user/Documents/data_812.ppt,0,application/vnd.ms-powerpoint,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+data_127.ini,/home/user/Documents/data_127.ini,0,text/plain,4,Documents,shallow,,False,,True,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+clip_37.mov,/home/user/Videos/Home Videos/clip_37.mov,0,video/quicktime,5,Home Videos,deep,,False,,True,False,2,tiny,video,False,1,0,60,Home Videos (4 types),10,safe,zero_byte_file
+image_19.svg,/home/user/Pictures/Family/image_19.svg,0,image/svg+xml,5,Family,deep,,False,,True,False,2,tiny,image,False,1,0,38,Family (5 types),10,safe,zero_byte_file
+audio_25.ogg,/home/user/Music/Rock/Subfolder_4/audio_25.ogg,0,audio/ogg,6,Subfolder_4,deep,,False,,True,False,2,tiny,audio,False,1,0,31,Subfolder_4 (3 types),10,safe,zero_byte_file
+photo_43.bmp,/home/user/Pictures/Wallpapers/photo_43.bmp,0,image/bmp,5,Wallpapers,deep,,False,,False,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+meeting_2023_07.rtf,/home/user/Documents/Research/meeting_2023_07.rtf,0,application/rtf,5,Research,deep,,False,,True,False,3,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+temp_831.sh,/home/user/Projects/Tools/temp_831.sh,0,application/x-sh,5,Tools,deep,,False,,False,True,2,tiny,code,False,1,0,54,Tools (10 types),60,high,"dangerous_extension,zero_byte_file"
+config.c,/home/user/Projects/config.c,0,text/x-csrc,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+temp_609.ppt,/home/user/Documents/Notes/temp_609.ppt,0,application/vnd.ms-powerpoint,5,Notes,deep,,False,,False,True,2,tiny,document,False,1,0,6,Notes (6 types),10,safe,zero_byte_file
+file_811.log,/home/user/Documents/Research/file_811.log,0,text/plain,5,Research,deep,,False,,False,False,2,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+file_837.xlsx,/home/user/Documents/Reports/file_837.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,5,Reports,deep,,False,,False,False,2,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+backup_757.pptx,/home/user/Documents/Templates/backup_757.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Templates,deep,,False,,False,True,2,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+export_534.apk,/home/user/Downloads/Installers/export_534.apk,0,application/vnd.android.package-archive,5,Installers,deep,,False,,False,False,2,tiny,archive,False,1,0,21,Installers (8 types),60,high,"dangerous_extension,zero_byte_file"
+app.rs,/home/user/Projects/Python/app.rs,0,text/x-rust,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+pic_23.bmp,/home/user/Pictures/Archive/pic_23.bmp,0,image/bmp,5,Archive,deep,,False,,True,False,2,tiny,image,False,1,0,34,Archive (6 types),10,safe,zero_byte_file
+recording_17.wmv,/home/user/Videos/recording_17.wmv,0,video/x-ms-wmv,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+data_190.db,/home/user/Documents/data_190.db,0,application/x-sqlite3,4,Documents,shallow,,False,,True,False,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+backup_922.zip,/home/user/Downloads/backup_922.zip,0,application/zip,4,Downloads,shallow,,False,,False,True,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+controller.cpp,/home/user/Projects/controller.cpp,0,text/x-c++src,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+document_514.sql,/home/user/Projects/document_514.sql,0,application/sql,4,Projects,shallow,,False,,False,False,2,tiny,database,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+backup_246.pptx,/home/user/Documents/Receipts/backup_246.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Receipts,deep,,False,,True,True,2,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+document_631.sqlite,/home/user/Documents/Receipts/document_631.sqlite,0,application/x-sqlite3,5,Receipts,deep,,False,,False,False,2,tiny,database,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+beat_85.wav,/home/user/Music/Singles/Subfolder_1/beat_85.wav,0,audio/wav,6,Subfolder_1,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+budget_2022_10.pdf,/home/user/Documents/budget_2022_10.pdf,0,application/pdf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+presentation_13.mp4,/home/user/Videos/Home Videos/Subfolder_5/presentation_13.mp4,0,video/mp4,6,Subfolder_5,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+document_342.msi,/home/user/Downloads/Installers/document_342.msi,0,application/x-msi,5,Installers,deep,,False,,True,False,2,tiny,application,False,1,0,21,Installers (8 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+backup_93.xml,/home/user/Projects/Game Dev/backup_93.xml,0,application/xml,5,Game Dev,deep,,False,,False,True,2,tiny,code,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+IMG_9936.jpg,/home/user/Pictures/Edited/IMG_9936.jpg,0,image/jpeg,5,Edited,deep,,False,,False,False,2,tiny,image,False,1,0,36,Edited (6 types),10,safe,zero_byte_file
+config.go,/home/user/Projects/Mobile Apps/config.go,0,text/x-go,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+file_607.sql,/home/user/Projects/Data Science/file_607.sql,0,application/sql,5,Data Science,deep,,False,,False,False,2,tiny,database,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+app.java,/home/user/Projects/Tools/app.java,0,text/x-java,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+contract_2025_01.txt,/home/user/Documents/Templates/contract_2025_01.txt,0,text/plain,5,Templates,deep,,False,,True,False,3,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+logo_100.jpeg,/home/user/Pictures/Vacation/logo_100.jpeg,0,image/jpeg,5,Vacation,deep,,False,,True,False,2,tiny,image,False,1,0,43,Vacation (5 types),10,safe,zero_byte_file
+backup_76.tar,/home/user/Downloads/Installers/backup_76.tar,0,application/x-tar,5,Installers,deep,,False,,False,True,2,tiny,archive,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+export_167.tar,/home/user/Downloads/Compressed/Subfolder_2/Subfolder_5/export_167.tar,0,application/x-tar,7,Subfolder_5,deep,,False,,True,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+track_57.m4a,/home/user/Music/Singles/track_57.m4a,0,audio/mp4,5,Singles,deep,,False,,False,False,2,tiny,audio,False,1,0,32,Singles (6 types),10,safe,zero_byte_file
+audio_12.aac,/home/user/Music/audio_12.aac,0,audio/aac,4,Music,shallow,,False,,True,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+main.ts,/home/user/Projects/Mobile Apps/main.ts,0,application/octet-stream,5,Mobile Apps,deep,,False,,False,False,1,tiny,executable,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+logo_23.jpg,/home/user/Pictures/Events/logo_23.jpg,0,image/jpeg,5,Events,deep,,False,,True,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+temp_218.bat,/home/user/Documents/Presentations/Subfolder_2/temp_218.bat,0,application/x-bat,6,Subfolder_2,deep,,False,,True,True,2,tiny,application,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+beat_46.aac,/home/user/Music/Singles/Subfolder_3/Subfolder_4/beat_46.aac,0,audio/aac,7,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+file_20.xls,/home/user/Documents/Receipts/file_20.xls,0,application/vnd.ms-excel,5,Receipts,deep,,False,,True,False,2,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+data_905.gz,/home/user/Downloads/data_905.gz,0,application/gzip,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+data_152.sh,/home/user/Projects/WebDev/data_152.sh,0,application/x-sh,5,WebDev,deep,,False,,True,False,2,tiny,code,False,1,0,55,WebDev (11 types),60,high,"dangerous_extension,zero_byte_file"
+IMG_6057.png,/home/user/Pictures/Camera Roll/Subfolder_2/Subfolder_2/IMG_6057.png,0,image/png,7,Subfolder_2,deep,,False,,False,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+specification_2025_08.pdf,/home/user/Documents/Work/specification_2025_08.pdf,0,application/pdf,5,Work,deep,,False,,True,False,3,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+file_519.conf,/home/user/Documents/Contracts/Subfolder_2/Subfolder_2/file_519.conf,0,text/plain,7,Subfolder_2,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+export_161.cfg,/home/user/Documents/export_161.cfg,0,text/plain,4,Documents,shallow,,False,,True,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+export_513.sqlite,/home/user/Documents/export_513.sqlite,0,application/x-sqlite3,4,Documents,shallow,,False,,False,False,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+document_253.conf,/home/user/Documents/Presentations/document_253.conf,0,text/plain,5,Presentations,deep,,False,,True,False,2,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+file_255.7z,/home/user/Downloads/Temp/file_255.7z,0,application/x-7z-compressed,5,Temp,deep,,False,,True,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+data_318.xml,/home/user/Projects/data_318.xml,0,application/xml,4,Projects,shallow,,False,,True,False,2,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+whitepaper_2024_08.odt,/home/user/Documents/Receipts/whitepaper_2024_08.odt,0,application/vnd.oasis.opendocument.text,5,Receipts,deep,,False,,True,False,3,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+backup_30.bat,/home/user/Documents/Receipts/backup_30.bat,0,application/x-bat,5,Receipts,deep,,False,,True,True,2,tiny,application,False,1,0,10,Receipts (11 types),60,high,"dangerous_extension,zero_byte_file"
+document_500.xml,/home/user/Projects/Python/document_500.xml,0,application/xml,5,Python,deep,,False,,False,False,2,tiny,code,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+document_607.zip,/home/user/Downloads/Browser Downloads/document_607.zip,0,application/zip,5,Browser Downloads,deep,,False,,False,False,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),10,safe,zero_byte_file
+VID_30284.flv,/home/user/Videos/VID_30284.flv,0,video/x-flv,4,Videos,shallow,,False,,True,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+whitepaper_2021_09.doc,/home/user/Documents/Archives/whitepaper_2021_09.doc,0,application/msword,5,Archives,deep,,False,,True,False,3,tiny,document,False,1,0,2,Archives (10 types),10,safe,zero_byte_file
+model.cpp,/home/user/Projects/Scripts/model.cpp,0,text/x-c++src,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+IMG_6539.png,/home/user/Pictures/IMG_6539.png,0,image/png,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+export_722.conf,/home/user/Documents/Reports/Subfolder_4/Subfolder_2/export_722.conf,0,text/plain,7,Subfolder_2,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+temp_31.exe,/home/user/Downloads/Temp/Subfolder_1/temp_31.exe,0,application/x-msdownload,6,Subfolder_1,deep,,False,,True,True,2,tiny,executable,False,1,0,,,100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+service.py,/home/user/Projects/Data Science/Subfolder_4/Subfolder_1/service.py,0,text/x-python,7,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+beat_2.mp3,/home/user/Music/Jazz/beat_2.mp3,0,audio/mpeg,5,Jazz,deep,,False,,True,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+data_856.gz,/home/user/Downloads/Compressed/data_856.gz,0,application/gzip,5,Compressed,deep,,False,,False,False,2,tiny,archive,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+movie_19.webm,/home/user/Videos/Clips/Subfolder_5/Subfolder_2/movie_19.webm,0,video/webm,7,Subfolder_2,deep,,False,,True,False,2,tiny,video,False,1,0,,,10,safe,zero_byte_file
+document_255.7z,/home/user/Downloads/Installers/Subfolder_4/document_255.7z,0,application/x-7z-compressed,6,Subfolder_4,deep,,False,,True,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+data_806.exe,/home/user/Downloads/Compressed/data_806.exe,0,application/x-msdownload,5,Compressed,deep,,False,,False,False,2,tiny,executable,False,1,0,20,Compressed (7 types),60,high,"dangerous_extension,zero_byte_file"
+data_932.sql,/home/user/Projects/Python/data_932.sql,0,application/sql,5,Python,deep,,False,,False,False,2,tiny,database,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+backup_811.conf,/home/user/Documents/Notes/Subfolder_2/Subfolder_1/backup_811.conf,0,text/plain,7,Subfolder_1,deep,,False,,False,True,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+image_63.bmp,/home/user/Pictures/Raw/image_63.bmp,0,image/bmp,5,Raw,deep,,False,,False,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+beat_14.wav,/home/user/Music/Pop/Subfolder_5/beat_14.wav,0,audio/wav,6,Subfolder_5,deep,,False,,True,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+file_202.apk,/home/user/Downloads/Temp/file_202.apk,0,application/vnd.android.package-archive,5,Temp,deep,,False,,True,False,2,tiny,archive,False,1,0,22,Temp (9 types),100,critical,"dangerous_extension,suspicious_location,zero_byte_file,multiple_indicators"
+banner_74.ico,/home/user/Pictures/banner_74.ico,0,image/x-icon,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+backup_315.zip,/home/user/Downloads/Compressed/backup_315.zip,0,application/zip,5,Compressed,deep,,False,,True,True,2,tiny,archive,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+track_67.m4a,/home/user/Music/track_67.m4a,0,audio/mp4,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+video_11.webm,/home/user/Videos/Exports/video_11.webm,0,video/webm,5,Exports,deep,,False,,True,False,2,tiny,video,False,1,0,59,Exports (4 types),10,safe,zero_byte_file
+export_696.xml,/home/user/Projects/Game Dev/Subfolder_3/export_696.xml,0,application/xml,6,Subfolder_3,deep,,False,,False,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+data_506.yml,/home/user/Projects/Mobile Apps/data_506.yml,0,application/x-yaml,5,Mobile Apps,deep,,False,,False,False,2,tiny,code,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+data_642.json,/home/user/Projects/data_642.json,0,application/json,4,Projects,shallow,,False,,False,False,2,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+DSC_5204.gif,/home/user/Pictures/Camera Roll/DSC_5204.gif,0,image/gif,5,Camera Roll,deep,,False,,False,False,2,tiny,image,False,1,0,35,Camera Roll (5 types),10,safe,zero_byte_file
+specification_2025_11.docx,/home/user/Documents/specification_2025_11.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+main.css,/home/user/Projects/Mobile Apps/Subfolder_1/main.css,0,text/css,6,Subfolder_1,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+export_748.db,/home/user/Documents/Contracts/export_748.db,0,application/x-sqlite3,5,Contracts,deep,,False,,False,False,2,tiny,database,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+utils.ts,/home/user/Projects/utils.ts,0,application/octet-stream,4,Projects,shallow,,False,,False,False,1,tiny,executable,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+document_355.dmg,/home/user/Downloads/Compressed/document_355.dmg,0,application/octet-stream,5,Compressed,deep,,False,,True,False,2,tiny,executable,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+image_83.svg,/home/user/Pictures/Events/image_83.svg,0,image/svg+xml,5,Events,deep,,False,,False,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+DSC_8210.webp,/home/user/Pictures/Screenshots/DSC_8210.webp,0,image/webp,5,Screenshots,deep,,False,,False,False,2,tiny,image,False,1,0,42,Screenshots (5 types),10,safe,zero_byte_file
+pic_17.gif,/home/user/Pictures/Family/pic_17.gif,0,image/gif,5,Family,deep,,False,,True,False,2,tiny,image,False,1,0,38,Family (5 types),10,safe,zero_byte_file
+mix_68.mp3,/home/user/Music/mix_68.mp3,0,audio/mpeg,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+image_30.svg,/home/user/Pictures/Wallpapers/image_30.svg,0,image/svg+xml,5,Wallpapers,deep,,False,,True,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+temp_579.xml,/home/user/Projects/Archive/temp_579.xml,0,application/xml,5,Archive,deep,,False,,False,True,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+document_984.rar,/home/user/Downloads/Browser Downloads/Subfolder_2/document_984.rar,0,application/x-rar-compressed,6,Subfolder_2,deep,,False,,False,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+pic_53.gif,/home/user/Pictures/Events/pic_53.gif,0,image/gif,5,Events,deep,,False,,False,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+view.rb,/home/user/Projects/Scripts/view.rb,0,text/x-ruby,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+recording_29.wmv,/home/user/Videos/Recordings/recording_29.wmv,0,video/x-ms-wmv,5,Recordings,deep,,False,,True,False,2,tiny,video,False,1,0,63,Recordings (3 types),10,safe,zero_byte_file
+temp_652.yml,/home/user/Projects/Archive/temp_652.yml,0,application/x-yaml,5,Archive,deep,,False,,False,True,2,tiny,code,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+recording_75.ogg,/home/user/Music/Singles/Subfolder_3/Subfolder_3/recording_75.ogg,0,audio/ogg,7,Subfolder_3,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+temp_480.sql,/home/user/Projects/WebDev/Subfolder_4/temp_480.sql,0,application/sql,6,Subfolder_4,deep,,False,,False,True,2,tiny,database,False,1,0,56,Subfolder_4 (3 types),10,safe,zero_byte_file
+document_325.xlsx,/home/user/Documents/Receipts/document_325.xlsx,0,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,5,Receipts,deep,,False,,True,False,2,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+controller.rb,/home/user/Projects/Python/controller.rb,0,text/x-ruby,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+data_253.xls,/home/user/Documents/data_253.xls,0,application/vnd.ms-excel,4,Documents,shallow,,False,,True,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+model.go,/home/user/Projects/model.go,0,text/x-go,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+icon_21.webp,/home/user/Pictures/Portraits/icon_21.webp,0,image/webp,5,Portraits,deep,,False,,True,False,2,tiny,image,False,1,0,40,Portraits (4 types),10,safe,zero_byte_file
+plan_2020_10.odt,/home/user/Documents/Templates/plan_2020_10.odt,0,application/vnd.oasis.opendocument.text,5,Templates,deep,,False,,True,False,3,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+file_974.pptx,/home/user/Documents/Spreadsheets/file_974.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,5,Spreadsheets,deep,,False,,False,False,2,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+track_57.aac,/home/user/Music/Albums/Subfolder_3/track_57.aac,0,audio/aac,6,Subfolder_3,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+agenda_2025_07.rtf,/home/user/Documents/Notes/Subfolder_3/Subfolder_2/agenda_2025_07.rtf,0,application/rtf,7,Subfolder_2,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+podcast_89.flac,/home/user/Music/Albums/podcast_89.flac,0,audio/flac,5,Albums,deep,,False,,False,False,2,tiny,audio,False,1,0,24,Albums (4 types),10,safe,zero_byte_file
+temp_424.gz,/home/user/Downloads/Installers/temp_424.gz,0,application/gzip,5,Installers,deep,,False,,False,True,2,tiny,archive,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+export_328.json,/home/user/Projects/export_328.json,0,application/json,4,Projects,shallow,,False,,True,False,2,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+file_137.dmg,/home/user/Downloads/Temp/file_137.dmg,0,application/octet-stream,5,Temp,deep,,False,,True,False,2,tiny,executable,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+summary_2021_10.rtf,/home/user/Documents/Work/summary_2021_10.rtf,0,application/rtf,5,Work,deep,,False,,True,False,3,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+file_1000.sql,/home/user/Projects/file_1000.sql,0,application/sql,4,Projects,shallow,,False,,True,False,2,tiny,database,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+song_94.mp3,/home/user/Music/song_94.mp3,0,audio/mpeg,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+backup_716.sh,/home/user/Projects/Scripts/Subfolder_5/backup_716.sh,0,application/x-sh,6,Subfolder_5,deep,,False,,False,True,2,tiny,code,False,1,0,,,60,high,"dangerous_extension,zero_byte_file"
+screenshot_9.png,/home/user/Pictures/Family/screenshot_9.png,0,image/png,5,Family,deep,,False,,False,False,2,tiny,image,False,1,0,38,Family (5 types),10,safe,zero_byte_file
+file_809.ppt,/home/user/Documents/Reports/file_809.ppt,0,application/vnd.ms-powerpoint,5,Reports,deep,,False,,False,False,2,tiny,document,False,1,0,11,Reports (7 types),10,safe,zero_byte_file
+backup_757.pptx,/home/user/Documents/backup_757.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,4,Documents,shallow,,False,,False,True,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+file_45.tiff,/home/user/Pictures/Landscape/file_45.tiff,0,image/tiff,5,Landscape,deep,,False,,False,False,2,tiny,image,False,1,0,39,Landscape (5 types),10,safe,zero_byte_file
+index.c,/home/user/Projects/Tools/index.c,0,text/x-csrc,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+main.php,/home/user/Projects/Scripts/main.php,0,application/x-php,5,Scripts,deep,,False,,False,False,1,tiny,code,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+invoice_2021_02.odt,/home/user/Documents/Templates/invoice_2021_02.odt,0,application/vnd.oasis.opendocument.text,5,Templates,deep,,False,,True,False,3,tiny,document,False,1,0,15,Templates (9 types),10,safe,zero_byte_file
+temp_460.exe,/home/user/Downloads/Browser Downloads/temp_460.exe,0,application/x-msdownload,5,Browser Downloads,deep,,False,,False,True,2,tiny,executable,False,1,0,18,Browser Downloads (7 types),60,high,"dangerous_extension,zero_byte_file"
+utils.css,/home/user/Projects/Game Dev/utils.css,0,text/css,5,Game Dev,deep,,False,,False,False,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+VID_99894.mov,/home/user/Videos/Archive/VID_99894.mov,0,video/quicktime,5,Archive,deep,,False,,False,False,2,tiny,video,False,1,0,58,Archive (3 types),10,safe,zero_byte_file
+agenda_2021_06.doc,/home/user/Documents/Receipts/agenda_2021_06.doc,0,application/msword,5,Receipts,deep,,False,,True,False,3,tiny,document,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+api.js,/home/user/Projects/api.js,0,application/javascript,4,Projects,shallow,,False,,False,False,1,tiny,code,False,1,0,45,Projects (17 types),60,high,"dangerous_extension,zero_byte_file"
+audio_7.flac,/home/user/Music/Classical/Subfolder_1/audio_7.flac,0,audio/flac,6,Subfolder_1,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+data_663.ini,/home/user/Documents/Work/Subfolder_2/Subfolder_1/data_663.ini,0,text/plain,7,Subfolder_1,deep,,False,,False,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+component.c,/home/user/Projects/Mobile Apps/Subfolder_3/component.c,0,text/x-csrc,6,Subfolder_3,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+file_268.zip,/home/user/Downloads/Temp/file_268.zip,0,application/zip,5,Temp,deep,,False,,True,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+backup_70.dmg,/home/user/Downloads/Installers/backup_70.dmg,0,application/octet-stream,5,Installers,deep,,False,,False,True,2,tiny,executable,False,1,0,21,Installers (8 types),10,safe,zero_byte_file
+document_497.yml,/home/user/Projects/WebDev/document_497.yml,0,application/x-yaml,5,WebDev,deep,,False,,False,False,2,tiny,code,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+main.rb,/home/user/Projects/Archive/main.rb,0,text/x-ruby,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+handler.c,/home/user/Projects/Tools/handler.c,0,text/x-csrc,5,Tools,deep,,False,,False,False,1,tiny,document,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+export_529.tiff,/home/user/Pictures/Wallpapers/export_529.tiff,0,image/tiff,5,Wallpapers,deep,,False,,False,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+podcast_62.wma,/home/user/Music/Electronic/podcast_62.wma,0,audio/x-ms-wma,5,Electronic,deep,,False,,False,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+screenshot_62.jpg,/home/user/Pictures/screenshot_62.jpg,0,image/jpeg,4,Pictures,shallow,,False,,False,False,2,tiny,image,False,1,0,33,Pictures (9 types),10,safe,zero_byte_file
+controller.css,/home/user/Projects/WebDev/Subfolder_3/Subfolder_5/controller.css,0,text/css,7,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+utils.js,/home/user/Projects/Game Dev/utils.js,0,application/javascript,5,Game Dev,deep,,False,,False,False,1,tiny,code,False,1,0,48,Game Dev (13 types),60,high,"dangerous_extension,zero_byte_file"
+data_707.sql,/home/user/Projects/Data Science/data_707.sql,0,application/sql,5,Data Science,deep,,False,,False,False,2,tiny,database,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+meeting_2021_06.docx,/home/user/Documents/Notes/Subfolder_3/meeting_2021_06.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,6,Subfolder_3,deep,,False,,True,False,3,tiny,document,False,1,0,,,10,safe,zero_byte_file
+file_238.db,/home/user/Documents/Receipts/Subfolder_4/Subfolder_5/file_238.db,0,application/x-sqlite3,7,Subfolder_5,deep,,False,,True,False,2,tiny,database,False,1,0,,,10,safe,zero_byte_file
+utils.go,/home/user/Projects/Python/utils.go,0,text/x-go,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+temp_89.gz,/home/user/Downloads/Compressed/Subfolder_4/temp_89.gz,0,application/gzip,6,Subfolder_4,deep,,False,,False,True,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+file_605.bat,/home/user/Documents/Receipts/file_605.bat,0,application/x-bat,5,Receipts,deep,,False,,False,False,2,tiny,application,False,1,0,10,Receipts (11 types),60,high,"dangerous_extension,zero_byte_file"
+backup_30.conf,/home/user/Documents/Reports/Subfolder_5/Subfolder_3/backup_30.conf,0,text/plain,7,Subfolder_3,deep,,False,,True,True,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+backup_316.json,/home/user/Projects/Python/backup_316.json,0,application/json,5,Python,deep,,False,,True,True,2,tiny,code,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+data_912.yml,/home/user/Projects/data_912.yml,0,application/x-yaml,4,Projects,shallow,,False,,False,False,2,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+screenshot_13.jpg,/home/user/Pictures/Vacation/screenshot_13.jpg,0,image/jpeg,5,Vacation,deep,,False,,True,False,2,tiny,image,False,1,0,43,Vacation (5 types),10,safe,zero_byte_file
+tutorial_3.mov,/home/user/Videos/Home Videos/tutorial_3.mov,0,video/quicktime,5,Home Videos,deep,,False,,True,False,2,tiny,video,False,1,0,60,Home Videos (4 types),10,safe,zero_byte_file
+document_385.log,/home/user/Documents/Work/Subfolder_1/document_385.log,0,text/plain,6,Subfolder_1,deep,,False,,True,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+temp_517.cfg,/home/user/Documents/Invoices/temp_517.cfg,0,text/plain,5,Invoices,deep,,False,,False,True,2,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+export_433.conf,/home/user/Documents/export_433.conf,0,text/plain,4,Documents,shallow,,False,,False,False,2,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+document_215.sh,/home/user/Projects/WebDev/document_215.sh,0,application/x-sh,5,WebDev,deep,,False,,True,False,2,tiny,code,False,1,0,55,WebDev (11 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+episode_14.wav,/home/user/Music/episode_14.wav,0,audio/wav,4,Music,shallow,,False,,True,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+data_211.yml,/home/user/Projects/Data Science/data_211.yml,0,application/x-yaml,5,Data Science,deep,,False,,True,False,2,tiny,code,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+plan_2025_07.docx,/home/user/Documents/Contracts/plan_2025_07.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Contracts,deep,,False,,True,False,3,tiny,document,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+movie_36.flv,/home/user/Videos/Home Videos/movie_36.flv,0,video/x-flv,5,Home Videos,deep,,False,,True,False,2,tiny,video,False,1,0,60,Home Videos (4 types),10,safe,zero_byte_file
+presentation_13.mov,/home/user/Videos/Archive/presentation_13.mov,0,video/quicktime,5,Archive,deep,,False,,True,False,2,tiny,video,False,1,0,58,Archive (3 types),10,safe,zero_byte_file
+notes_2024_08.doc,/home/user/Documents/notes_2024_08.doc,0,application/msword,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+mix_57.wma,/home/user/Music/Electronic/mix_57.wma,0,audio/x-ms-wma,5,Electronic,deep,,False,,False,False,2,tiny,audio,False,1,0,26,Electronic (6 types),10,safe,zero_byte_file
+document_251.sqlite,/home/user/Documents/Spreadsheets/document_251.sqlite,0,application/x-sqlite3,5,Spreadsheets,deep,,False,,True,False,2,tiny,database,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+file_203.xml,/home/user/Projects/Game Dev/file_203.xml,0,application/xml,5,Game Dev,deep,,False,,True,False,2,tiny,code,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+export_208.pptx,/home/user/Documents/Research/Subfolder_2/export_208.pptx,0,application/vnd.openxmlformats-officedocument.presentationml.presentation,6,Subfolder_2,deep,,False,,True,False,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+movie_46.avi,/home/user/Videos/Archive/movie_46.avi,0,video/x-msvideo,5,Archive,deep,,False,,False,False,2,tiny,video,False,1,0,58,Archive (3 types),10,safe,zero_byte_file
+file_960.json,/home/user/Projects/Tools/Subfolder_2/Subfolder_5/file_960.json,0,application/json,7,Subfolder_5,deep,,False,,False,False,2,tiny,code,False,1,0,,,10,safe,zero_byte_file
+main.go,/home/user/Projects/Scripts/main.go,0,text/x-go,5,Scripts,deep,,False,,False,False,1,tiny,document,False,1,0,52,Scripts (8 types),10,safe,zero_byte_file
+backup_869.conf,/home/user/Documents/Invoices/backup_869.conf,0,text/plain,5,Invoices,deep,,False,,False,True,2,tiny,document,False,1,0,5,Invoices (11 types),10,safe,zero_byte_file
+icon_17.jpg,/home/user/Pictures/Landscape/icon_17.jpg,0,image/jpeg,5,Landscape,deep,,False,,True,False,2,tiny,image,False,1,0,39,Landscape (5 types),10,safe,zero_byte_file
+audio_67.m4a,/home/user/Music/audio_67.m4a,0,audio/mp4,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+export_372.zip,/home/user/Downloads/Browser Downloads/Subfolder_3/export_372.zip,0,application/zip,6,Subfolder_3,deep,,False,,True,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+budget_2022_06.rtf,/home/user/Documents/Spreadsheets/budget_2022_06.rtf,0,application/rtf,5,Spreadsheets,deep,,False,,True,False,3,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+api.java,/home/user/Projects/Game Dev/Subfolder_5/Subfolder_3/api.java,0,text/x-java,7,Subfolder_3,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+temp_936.cfg,/home/user/Documents/Contracts/Subfolder_2/Subfolder_5/temp_936.cfg,0,text/plain,7,Subfolder_5,deep,,False,,False,True,2,tiny,document,False,1,0,,,10,safe,zero_byte_file
+document_695.sqlite,/home/user/Documents/Work/Subfolder_5/document_695.sqlite,0,application/x-sqlite3,6,Subfolder_5,deep,,False,,False,False,2,tiny,database,False,1,0,,,10,safe,zero_byte_file
+backup_620.apk,/home/user/Downloads/backup_620.apk,0,application/vnd.android.package-archive,4,Downloads,shallow,,False,,False,True,2,tiny,archive,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+client.go,/home/user/Projects/Data Science/client.go,0,text/x-go,5,Data Science,deep,,False,,False,False,1,tiny,document,False,1,0,47,Data Science (12 types),10,safe,zero_byte_file
+proposal_2025_09.pdf,/home/user/Documents/Research/proposal_2025_09.pdf,0,application/pdf,5,Research,deep,,False,,True,False,3,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+temp_765.conf,/home/user/Documents/Notes/temp_765.conf,0,text/plain,5,Notes,deep,,False,,False,True,2,tiny,document,False,1,0,6,Notes (6 types),10,safe,zero_byte_file
+export_178.apk,/home/user/Downloads/export_178.apk,0,application/vnd.android.package-archive,4,Downloads,shallow,,False,,True,False,2,tiny,archive,False,1,0,17,Downloads (9 types),60,high,"dangerous_extension,zero_byte_file"
+file_656.gz,/home/user/Downloads/Compressed/file_656.gz,0,application/gzip,5,Compressed,deep,,False,,False,False,2,tiny,archive,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+document_884.sh,/home/user/Projects/Python/document_884.sh,0,application/x-sh,5,Python,deep,,False,,False,False,2,tiny,code,False,1,0,50,Python (16 types),100,critical,"dangerous_extension,zero_byte_file,disguised_executable,multiple_indicators"
+banner_92.gif,/home/user/Pictures/Events/banner_92.gif,0,image/gif,5,Events,deep,,False,,False,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+file_519.zip,/home/user/Downloads/Compressed/Subfolder_2/file_519.zip,0,application/zip,6,Subfolder_2,deep,,False,,False,False,2,tiny,archive,False,1,0,,,10,safe,zero_byte_file
+photo_28.webp,/home/user/Pictures/Landscape/Subfolder_1/photo_28.webp,0,image/webp,6,Subfolder_1,deep,,False,,True,False,2,tiny,image,False,1,0,,,10,safe,zero_byte_file
+backup_972.bat,/home/user/Documents/backup_972.bat,0,application/x-bat,4,Documents,shallow,,False,,False,True,2,tiny,application,False,1,0,1,Documents (17 types),60,high,"dangerous_extension,zero_byte_file"
+footage_45.mkv,/home/user/Videos/footage_45.mkv,0,video/x-matroska,4,Videos,shallow,,False,,False,False,2,tiny,video,False,1,0,57,Videos (7 types),10,safe,zero_byte_file
+podcast_94.m4a,/home/user/Music/podcast_94.m4a,0,audio/mp4,4,Music,shallow,,False,,False,False,2,tiny,audio,False,1,0,23,Music (7 types),10,safe,zero_byte_file
+backup_696.cfg,/home/user/Documents/Work/backup_696.cfg,0,text/plain,5,Work,deep,,False,,False,True,2,tiny,document,False,1,0,16,Work (9 types),10,safe,zero_byte_file
+export_494.yaml,/home/user/Projects/Python/export_494.yaml,0,application/x-yaml,5,Python,deep,,False,,False,False,2,tiny,code,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+export_512.ppt,/home/user/Documents/Contracts/Subfolder_1/export_512.ppt,0,application/vnd.ms-powerpoint,6,Subfolder_1,deep,,False,,False,False,2,tiny,document,False,1,0,4,Subfolder_1 (2 types),10,safe,zero_byte_file
+notes_2021_08.odt,/home/user/Documents/notes_2021_08.odt,0,application/vnd.oasis.opendocument.text,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+audio_27.m4a,/home/user/Music/Rock/audio_27.m4a,0,audio/mp4,5,Rock,deep,,False,,True,False,2,tiny,audio,False,1,0,30,Rock (5 types),10,safe,zero_byte_file
+file_85.sql,/home/user/Projects/Tools/file_85.sql,0,application/sql,5,Tools,deep,,False,,False,False,2,tiny,database,False,1,0,54,Tools (10 types),10,safe,zero_byte_file
+backup_434.gz,/home/user/Downloads/backup_434.gz,0,application/gzip,4,Downloads,shallow,,False,,False,True,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+icon_42.svg,/home/user/Pictures/Raw/icon_42.svg,0,image/svg+xml,5,Raw,deep,,False,,False,False,2,tiny,image,False,1,0,41,Raw (6 types),10,safe,zero_byte_file
+test.java,/home/user/Projects/Game Dev/test.java,0,text/x-java,5,Game Dev,deep,,False,,False,True,1,tiny,document,False,1,0,48,Game Dev (13 types),10,safe,zero_byte_file
+data_258.rar,/home/user/Downloads/data_258.rar,0,application/x-rar-compressed,4,Downloads,shallow,,False,,True,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+helper.rb,/home/user/Projects/Data Science/Subfolder_5/helper.rb,0,text/x-ruby,6,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+wallpaper_87.jpg,/home/user/Pictures/Wallpapers/wallpaper_87.jpg,0,image/jpeg,5,Wallpapers,deep,,False,,False,False,2,tiny,image,False,1,0,44,Wallpapers (5 types),10,safe,zero_byte_file
+view.java,/home/user/Projects/Python/view.java,0,text/x-java,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+temp_654.sqlite,/home/user/Documents/Contracts/temp_654.sqlite,0,application/x-sqlite3,5,Contracts,deep,,False,,False,True,2,tiny,database,False,1,0,3,Contracts (7 types),10,safe,zero_byte_file
+temp_988.zip,/home/user/Downloads/Browser Downloads/temp_988.zip,0,application/zip,5,Browser Downloads,deep,,False,,False,True,2,tiny,archive,False,1,0,18,Browser Downloads (7 types),10,safe,zero_byte_file
+podcast_82.wma,/home/user/Music/Podcasts/podcast_82.wma,0,audio/x-ms-wma,5,Podcasts,deep,,False,,False,False,2,tiny,audio,False,1,0,28,Podcasts (3 types),10,safe,zero_byte_file
+file_820.xml,/home/user/Projects/file_820.xml,0,application/xml,4,Projects,shallow,,False,,False,False,2,tiny,code,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+file_376.gz,/home/user/Downloads/Temp/file_376.gz,0,application/gzip,5,Temp,deep,,False,,True,False,2,tiny,archive,False,1,0,22,Temp (9 types),10,safe,zero_byte_file
+export_162.sh,/home/user/Projects/Archive/export_162.sh,0,application/x-sh,5,Archive,deep,,False,,True,False,2,tiny,code,False,1,0,46,Archive (16 types),60,high,"dangerous_extension,zero_byte_file"
+index.java,/home/user/Projects/Archive/index.java,0,text/x-java,5,Archive,deep,,False,,False,False,1,tiny,document,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+api.rb,/home/user/Projects/api.rb,0,text/x-ruby,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+whitepaper_2020_12.doc,/home/user/Documents/Research/whitepaper_2020_12.doc,0,application/msword,5,Research,deep,,False,,True,False,3,tiny,document,False,1,0,12,Research (10 types),10,safe,zero_byte_file
+letter_2021_09.doc,/home/user/Documents/Taxes/letter_2021_09.doc,0,application/msword,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+component.ts,/home/user/Projects/Mobile Apps/component.ts,0,application/octet-stream,5,Mobile Apps,deep,,False,,False,False,1,tiny,executable,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+specification_2022_03.rtf,/home/user/Documents/Taxes/specification_2022_03.rtf,0,application/rtf,5,Taxes,deep,,False,,True,False,3,tiny,document,False,1,0,14,Taxes (10 types),10,safe,zero_byte_file
+config.c,/home/user/Projects/Mobile Apps/config.c,0,text/x-csrc,5,Mobile Apps,deep,,False,,False,False,1,tiny,document,False,1,0,49,Mobile Apps (8 types),10,safe,zero_byte_file
+document_432.sqlite,/home/user/Documents/document_432.sqlite,0,application/x-sqlite3,4,Documents,shallow,,False,,False,False,2,tiny,database,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+file_218.sql,/home/user/Projects/Python/file_218.sql,0,application/sql,5,Python,deep,,False,,True,False,2,tiny,database,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+helper.js,/home/user/Projects/Archive/helper.js,0,application/javascript,5,Archive,deep,,False,,False,False,1,tiny,code,False,1,0,46,Archive (16 types),60,high,"dangerous_extension,zero_byte_file"
+VID_25352.mkv,/home/user/Videos/Tutorials/VID_25352.mkv,0,video/x-matroska,5,Tutorials,deep,,False,,True,False,2,tiny,video,False,1,0,64,Tutorials (4 types),10,safe,zero_byte_file
+summary_2022_03.docx,/home/user/Documents/Spreadsheets/summary_2022_03.docx,0,application/vnd.openxmlformats-officedocument.wordprocessingml.document,5,Spreadsheets,deep,,False,,True,False,3,tiny,document,False,1,0,13,Spreadsheets (10 types),10,safe,zero_byte_file
+utils.ts,/home/user/Projects/Archive/utils.ts,0,application/octet-stream,5,Archive,deep,,False,,False,False,1,tiny,executable,False,1,0,46,Archive (16 types),10,safe,zero_byte_file
+utils.js,/home/user/Projects/Archive/utils.js,0,application/javascript,5,Archive,deep,,False,,False,False,1,tiny,code,False,1,0,46,Archive (16 types),60,high,"dangerous_extension,zero_byte_file"
+IMG_4293.png,/home/user/Pictures/Events/IMG_4293.png,0,image/png,5,Events,deep,,False,,False,False,2,tiny,image,False,1,0,37,Events (7 types),10,safe,zero_byte_file
+guide_2023_12.rtf,/home/user/Documents/guide_2023_12.rtf,0,application/rtf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+export_592.zip,/home/user/Downloads/Compressed/export_592.zip,0,application/zip,5,Compressed,deep,,False,,False,False,2,tiny,archive,False,1,0,20,Compressed (7 types),10,safe,zero_byte_file
+middleware.c,/home/user/Projects/middleware.c,0,text/x-csrc,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+index.cpp,/home/user/Projects/Python/index.cpp,0,text/x-c++src,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+recording_28.flv,/home/user/Videos/Projects/recording_28.flv,0,video/x-flv,5,Projects,deep,,False,,True,False,2,tiny,video,False,1,0,62,Projects (2 types),10,safe,zero_byte_file
+service.cpp,/home/user/Projects/service.cpp,0,text/x-c++src,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+specification_2025_09.rtf,/home/user/Documents/specification_2025_09.rtf,0,application/rtf,4,Documents,shallow,,False,,True,False,3,tiny,document,False,1,0,1,Documents (17 types),10,safe,zero_byte_file
+document_138.sqlite,/home/user/Documents/Receipts/document_138.sqlite,0,application/x-sqlite3,5,Receipts,deep,,False,,True,False,2,tiny,database,False,1,0,10,Receipts (11 types),10,safe,zero_byte_file
+component.cpp,/home/user/Projects/Python/component.cpp,0,text/x-c++src,5,Python,deep,,False,,False,False,1,tiny,document,False,1,0,50,Python (16 types),10,safe,zero_byte_file
+audio_40.wav,/home/user/Music/Playlists/Subfolder_4/audio_40.wav,0,audio/wav,6,Subfolder_4,deep,,False,,False,False,2,tiny,audio,False,1,0,,,10,safe,zero_byte_file
+specification_2021_05.pdf,/home/user/Documents/Presentations/specification_2021_05.pdf,0,application/pdf,5,Presentations,deep,,False,,True,False,3,tiny,document,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+temp_810.7z,/home/user/Downloads/temp_810.7z,0,application/x-7z-compressed,4,Downloads,shallow,,False,,False,True,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+temp_772.db,/home/user/Documents/Invoices/Subfolder_3/temp_772.db,0,application/x-sqlite3,6,Subfolder_3,deep,,False,,False,True,2,tiny,database,False,1,0,,,10,safe,zero_byte_file
+helper.java,/home/user/Projects/WebDev/helper.java,0,text/x-java,5,WebDev,deep,,False,,False,False,1,tiny,document,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+beat_33.m4a,/home/user/Music/Playlists/beat_33.m4a,0,audio/mp4,5,Playlists,deep,,False,,True,False,2,tiny,audio,False,1,0,27,Playlists (3 types),10,safe,zero_byte_file
+client.java,/home/user/Projects/Scripts/Subfolder_5/client.java,0,text/x-java,6,Subfolder_5,deep,,False,,False,False,1,tiny,document,False,1,0,,,10,safe,zero_byte_file
+mix_19.aac,/home/user/Music/Classical/mix_19.aac,0,audio/aac,5,Classical,deep,,False,,True,False,2,tiny,audio,False,1,0,25,Classical (5 types),10,safe,zero_byte_file
+main.py,/home/user/Projects/main.py,0,text/x-python,4,Projects,shallow,,False,,False,False,1,tiny,document,False,1,0,45,Projects (17 types),10,safe,zero_byte_file
+export_513.rar,/home/user/Downloads/export_513.rar,0,application/x-rar-compressed,4,Downloads,shallow,,False,,False,False,2,tiny,archive,False,1,0,17,Downloads (9 types),10,safe,zero_byte_file
+api.ts,/home/user/Projects/WebDev/api.ts,0,application/octet-stream,5,WebDev,deep,,False,,False,False,1,tiny,executable,False,1,0,55,WebDev (11 types),10,safe,zero_byte_file
+footage_16.avi,/home/user/Videos/Archive/footage_16.avi,0,video/x-msvideo,5,Archive,deep,,False,,True,False,2,tiny,video,False,1,0,58,Archive (3 types),10,safe,zero_byte_file
+backup_873.sqlite,/home/user/Documents/Presentations/backup_873.sqlite,0,application/x-sqlite3,5,Presentations,deep,,False,,False,True,2,tiny,database,False,1,0,9,Presentations (9 types),10,safe,zero_byte_file
+banner_12.jpg,/home/user/Pictures/Camera Roll/banner_12.jpg,0,image/jpeg,5,Camera Roll,deep,,False,,True,False,2,tiny,image,False,1,0,35,Camera Roll (5 types),10,safe,zero_byte_file
